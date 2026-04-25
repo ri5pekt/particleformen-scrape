@@ -1,0 +1,106 @@
+.button-verify, .button-login {
+  box-shadow: 0 12px 24px 0 rgba(0, 0, 0, 0.2);
+}
+
+.button-verify, .button-login, .button-save, .button-save-account {
+  min-height: 55px;
+  min-width: 250px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  background-color: #0038B1;
+  border: none;
+  border-radius: 0.3125rem;
+  color: white;
+  text-transform: uppercase;
+  overflow: hidden;
+}
+@media (max-width: 350px) {
+  .button-verify, .button-login, .button-save, .button-save-account {
+    min-width: 210px;
+  }
+}
+.button-verify span, .button-login span, .button-save span, .button-save-account span {
+  position: absolute;
+  line-height: 0;
+}
+.button-verify span i, .button-login span i, .button-save span i, .button-save-account span i {
+  transform-origin: center center;
+}
+.button-verify span:nth-of-type(1), .button-login span:nth-of-type(1), .button-save span:nth-of-type(1), .button-save-account span:nth-of-type(1) {
+  top: 50%;
+  transform: translateY(-50%);
+  line-height: 120%;
+}
+.button-verify span:nth-of-type(2), .button-login span:nth-of-type(2), .button-save span:nth-of-type(2), .button-save-account span:nth-of-type(2) {
+  top: 100%;
+  transform: translateY(0%);
+  font-size: 24px;
+}
+.button-verify span:nth-of-type(3), .button-login span:nth-of-type(3), .button-save span:nth-of-type(3), .button-save-account span:nth-of-type(3) {
+  display: none;
+}
+.button-verify.active, .button-login.active, .button-save.active, .button-save-account.active {
+  background-color: #0038B1;
+}
+.button-verify.active span:nth-of-type(1), .button-login.active span:nth-of-type(1), .button-save.active span:nth-of-type(1), .button-save-account.active span:nth-of-type(1) {
+  top: -100%;
+  transform: translateY(-50%);
+}
+.button-verify.active span:nth-of-type(2), .button-login.active span:nth-of-type(2), .button-save.active span:nth-of-type(2), .button-save-account.active span:nth-of-type(2) {
+  top: 50%;
+  transform: translateY(-50%);
+}
+.button-verify.active span:nth-of-type(2) i, .button-login.active span:nth-of-type(2) i, .button-save.active span:nth-of-type(2) i, .button-save-account.active span:nth-of-type(2) i {
+  animation: loading 500ms linear infinite;
+}
+.button-verify.active span:nth-of-type(3), .button-login.active span:nth-of-type(3), .button-save.active span:nth-of-type(3), .button-save-account.active span:nth-of-type(3) {
+  display: none;
+}
+.button-verify.finished, .button-login.finished, .button-save.finished, .button-save-account.finished {
+  background-color: rgb(0, 72.1355932203, 228);
+}
+.button-verify.finished .submit, .button-login.finished .submit, .button-save.finished .submit, .button-save-account.finished .submit {
+  display: none;
+}
+.button-verify.finished .loading, .button-login.finished .loading, .button-save.finished .loading, .button-save-account.finished .loading {
+  display: none;
+}
+.button-verify.finished .check, .button-login.finished .check, .button-save.finished .check, .button-save-account.finished .check {
+  display: block !important;
+  font-size: 24px;
+  animation: scale 0.7s linear;
+}
+.button-verify.finished .check i, .button-login.finished .check i, .button-save.finished .check i, .button-save-account.finished .check i {
+  transform-origin: center center;
+}
+@keyframes loading {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+@keyframes scale {
+  0% {
+    transform: scale(10);
+  }
+  50% {
+    transform: scale(0.2);
+  }
+  70% {
+    transform: scale(1.2);
+  }
+  90% {
+    transform: scale(0.7);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.button-save:disabled {
+  cursor: auto !important;
+  background: #6b83b8 !important;
+}/*# sourceMappingURL=button-animate.css.map */

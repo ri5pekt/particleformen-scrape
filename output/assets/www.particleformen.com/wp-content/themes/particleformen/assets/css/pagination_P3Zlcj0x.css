@@ -1,0 +1,33 @@
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.pagination [aria-current=page] {
+  background-color: #222A58;
+  color: #fff;
+  border-radius: 50%;
+}
+.pagination .next:hover path {
+  transition: stroke 0.15s ease-in;
+  stroke: #fff;
+}
+
+.page-numbers {
+  width: 30.34px;
+  height: 30.34px;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 133.7%;
+  text-transform: capitalize;
+  color: #222A58;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease-in, color 0.15s ease-in;
+  border-radius: 50%;
+}
+.page-numbers:hover {
+  background-color: #222A58;
+  color: #fff;
+}/*# sourceMappingURL=pagination.css.map */

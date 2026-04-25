@@ -1,0 +1,24 @@
+.list_item_container {
+  display: flex;
+  align-items: center;
+}
+.list_item_container .image {
+  max-width: 54px;
+  margin: 5px;
+}
+
+.ui-menu-item .ui-state-active {
+  border: none !important;
+  background: #007fff;
+  font-weight: normal;
+  color: #fff;
+}
+.ui-menu-item .ui-menu-item-wrapper {
+  display: block;
+}
+
+ul.ui-menu {
+  max-width: 495px;
+}
+
+/*# sourceMappingURL=style.css.map */

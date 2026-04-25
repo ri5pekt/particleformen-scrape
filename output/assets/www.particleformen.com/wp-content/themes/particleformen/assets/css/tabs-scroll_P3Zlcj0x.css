@@ -1,0 +1,513 @@
+@import url("../../../../../../fonts.googleapis.com/css2_P2ZhbWls.css");
+section.scroll-tabs {
+  padding: 120px 0;
+  background: #14161f;
+}
+section.scroll-tabs .section-inner {
+  padding: 0 20px;
+  margin: auto;
+  max-width: 1600px;
+}
+section.scroll-tabs .parts {
+  display: flex;
+  align-items: stretch;
+  gap: 40px;
+}
+section.scroll-tabs .parts .part-images {
+  height: 600px;
+  width: calc(60% - 20px);
+  flex-shrink: 0;
+}
+section.scroll-tabs .parts .part-text {
+  width: calc(40% - 20px);
+  flex-shrink: 0;
+}
+section.scroll-tabs .part-text > .title {
+  font-family: "Libre Bodoni";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: #ffffff;
+  max-width: 340px;
+}
+section.scroll-tabs .part-images .tabs {
+  height: 100%;
+  width: 100%;
+  position: relative;
+}
+section.scroll-tabs .part-images .tabs .tab {
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+section.scroll-tabs .part-images .tabs .tab:first-child .images img {
+  opacity: 1;
+}
+section.scroll-tabs .part-images .images {
+  display: flex;
+  gap: 32px;
+  align-items: stretch;
+  height: 100%;
+}
+section.scroll-tabs .part-images .images img {
+  border-radius: 6px;
+  overflow: hidden;
+  flex: 1;
+  -o-object-fit: cover;
+     object-fit: cover;
+  min-width: 0;
+  height: 100%;
+  opacity: 0;
+}
+section.scroll-tabs .part-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+section.scroll-tabs .part-text .items .item {
+  margin-top: 32px;
+  padding-left: 64px;
+  position: relative;
+}
+section.scroll-tabs .part-text .items .item:last-child .line-bottom {
+  display: none !important;
+}
+section.scroll-tabs .part-text .items .item:first-child {
+  margin-top: 0;
+}
+section.scroll-tabs .part-text .items .item:first-child .box .content {
+  height: 56px;
+  opacity: 1;
+}
+section.scroll-tabs .part-text .items .item:first-child .mark {
+  height: 18px;
+  width: 18px;
+}
+section.scroll-tabs .part-text .items .item:first-child .mark .circle {
+  opacity: 0.5;
+  transform: translateX(-50%) translateY(-50%) scale(1);
+}
+section.scroll-tabs .part-text .items .item:first-child .line-top {
+  opacity: 1;
+  display: none !important;
+}
+section.scroll-tabs .part-text .items .item:first-child .line-bottom {
+  opacity: 1;
+}
+section.scroll-tabs .part-text .items .item .mark {
+  position: absolute;
+  top: 30px;
+  left: 8px;
+  height: 14px;
+  width: 14px;
+  border-radius: 100%;
+  background: #7a81ad;
+  z-index: 9;
+}
+section.scroll-tabs .part-text .items .item .mark .circle {
+  position: absolute;
+  display: block;
+  height: 32px;
+  width: 32px;
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-50%) scale(0);
+  border-radius: 100%;
+  background: #7a81ad;
+  opacity: 0;
+  z-index: 9;
+}
+section.scroll-tabs .part-text .items .item .line-top {
+  width: 1px;
+  position: absolute;
+  background: linear-gradient(to top, #7a81ad, #14161f);
+  top: -20px;
+  height: 50px;
+  left: 16px;
+  opacity: 0;
+}
+section.scroll-tabs .part-text .items .item .line-bottom {
+  width: 1px;
+  position: absolute;
+  background: linear-gradient(to bottom, #7a81ad, #14161f);
+  bottom: -20px;
+  top: 44px;
+  left: 16px;
+  opacity: 0;
+}
+section.scroll-tabs .part-text .items .item .box {
+  background: #1c1e29;
+  padding: 24px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+section.scroll-tabs .part-text .items .item .box:hover .title {
+  color: #7a81ad;
+}
+section.scroll-tabs .part-text .items .item .box .title {
+  font-family: "Libre Bodoni";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.5;
+  text-transform: uppercase;
+  color: #ffffff;
+  transition: 0.5s;
+}
+section.scroll-tabs .part-text .items .item .box .content {
+  height: 0;
+  overflow: hidden;
+}
+section.scroll-tabs .part-text .items .item .box .content p {
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #ffffff;
+  padding-top: 8px;
+}
+
+section.scroll-tabs-mobile {
+  padding: 45px 0;
+  background: #14161f;
+}
+section.scroll-tabs-mobile .section-inner {
+  padding: 0 20px;
+  margin: auto;
+  max-width: 1600px;
+}
+section.scroll-tabs-mobile .section-inner > .title {
+  font-family: "Libre Bodoni";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: #ffffff;
+  max-width: 340px;
+}
+section.scroll-tabs-mobile .items {
+  margin-top: 32px;
+}
+section.scroll-tabs-mobile .items .item {
+  margin-top: 20px;
+  padding-left: 35px;
+  position: relative;
+}
+section.scroll-tabs-mobile .items .item:first-child {
+  margin-top: 0;
+}
+section.scroll-tabs-mobile .items .item:first-child .box .content {
+  height: auto;
+}
+section.scroll-tabs-mobile .items .item:first-child .mark {
+  height: 18px;
+  width: 18px;
+}
+section.scroll-tabs-mobile .items .item:first-child .mark .circle {
+  opacity: 0.5;
+  transform: translateX(-50%) translateY(-50%) scale(1);
+}
+section.scroll-tabs-mobile .items .item:first-child .line-top {
+  opacity: 1;
+  display: none !important;
+}
+section.scroll-tabs-mobile .items .item:first-child .line-bottom {
+  opacity: 1;
+}
+section.scroll-tabs-mobile .items .item .mark {
+  position: absolute;
+  top: 23px;
+  left: 0px;
+  height: 14px;
+  width: 14px;
+  border-radius: 100%;
+  background: #7a81ad;
+  z-index: 9;
+}
+section.scroll-tabs-mobile .items .item .mark .circle {
+  position: absolute;
+  display: block;
+  height: 32px;
+  width: 32px;
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-50%) scale(0);
+  border-radius: 100%;
+  background: #7a81ad;
+  opacity: 0;
+  z-index: 9;
+}
+section.scroll-tabs-mobile .items .item .line-top {
+  width: 1px;
+  position: absolute;
+  background: linear-gradient(to top, #7a81ad, #14161f);
+  top: -20px;
+  height: 44px;
+  left: 9px;
+  opacity: 0;
+}
+section.scroll-tabs-mobile .items .item .line-bottom {
+  width: 1px;
+  position: absolute;
+  background: linear-gradient(to bottom, #7a81ad, #14161f);
+  bottom: -20px;
+  top: 41px;
+  left: 9px;
+  opacity: 0;
+}
+section.scroll-tabs-mobile .items .item .box {
+  background: #1c1e29;
+  padding: 20px;
+  border-radius: 6px;
+}
+section.scroll-tabs-mobile .items .item .box .title {
+  font-family: "Libre Bodoni";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 1.5;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+section.scroll-tabs-mobile .items .item .box .content {
+  overflow: hidden;
+  height: 0;
+}
+section.scroll-tabs-mobile .items .item .box .content p {
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #ffffff;
+  padding-top: 8px;
+}
+section.scroll-tabs-mobile .items .item .box .images {
+  display: flex;
+  gap: 16px;
+  flex-direction: column;
+  margin-top: 16px;
+}
+section.scroll-tabs-mobile .items .item .box .images img {
+  border-radius: 6px;
+  overflow: hidden;
+  -o-object-fit: cover;
+     object-fit: cover;
+  min-width: 0;
+  width: 100%;
+  height: 63px;
+}
+
+.pin-spacer {
+  background: #14161f;
+}
+
+.varros-style + .pin-spacer {
+  background: #f1eee9;
+}
+
+.scroll-tabs-varros {
+  padding: 120px 0;
+  background: #f1eee9;
+}
+.scroll-tabs-varros .pin-spacer {
+  background: #f1eee9;
+}
+.scroll-tabs-varros .section-inner {
+  padding: 0 20px;
+  margin: auto;
+  max-width: 1120px;
+}
+.scroll-tabs-varros .top-title {
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 1.25;
+  text-transform: uppercase;
+  color: #100f0d;
+}
+.scroll-tabs-varros .items {
+  display: flex;
+  margin-top: 48px;
+  border: 1px solid #d2d0cc;
+  border-radius: 6px;
+  height: 580px;
+}
+.scroll-tabs-varros .items .item {
+  height: 100%;
+  display: flex;
+  border-left: 1px solid #d2d0cc;
+  flex: 0 0 auto;
+}
+.scroll-tabs-varros .items .item .images {
+  display: flex;
+  gap: 12px;
+  margin-top: 40px;
+  flex: 0 0 auto;
+}
+.scroll-tabs-varros .items .item .images img {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 360px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 6px;
+  display: block;
+}
+.scroll-tabs-varros .items .item .part-left {
+  width: 120px;
+  flex-shrink: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px;
+  cursor: pointer;
+}
+.scroll-tabs-varros .items .item .part-left .circle {
+  height: 16px;
+  width: 16px;
+  background: #932829;
+  border-radius: 100%;
+  margin-top: 15px;
+}
+.scroll-tabs-varros .items .item .part-left .title {
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.5;
+  text-transform: uppercase;
+  color: #100f0d;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  transform: rotate(180deg);
+  white-space: nowrap;
+}
+.scroll-tabs-varros .items .item .part-right {
+  width: 0;
+  opacity: 0;
+  flex: 0 0 0;
+  overflow: hidden;
+  padding: 40px 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.scroll-tabs-varros .items .item .part-right .title {
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 1.5;
+  text-transform: uppercase;
+  color: #100f0d;
+}
+.scroll-tabs-varros .items .item .part-right .text {
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #100f0d;
+  margin-top: 12px;
+  max-width: 440px;
+}
+.scroll-tabs-varros .items .item .part-right .text p {
+  font-size: inherit;
+}
+.scroll-tabs-varros .items .item:first-child {
+  flex: 1 1 auto;
+}
+.scroll-tabs-varros .items .item:first-child .part-right {
+  flex: 1 1 auto;
+  width: auto;
+  opacity: 1;
+  padding-right: 40px;
+}
+.scroll-tabs-varros .items .item:first-child .part-left .title {
+  color: #b2ada4;
+}
+@media only screen and (max-width: 1440px) {
+  .scroll-tabs-varros {
+    padding: 60px 0;
+  }
+  .scroll-tabs-varros .top-title {
+    font-size: 40px;
+  }
+  .scroll-tabs-varros .top-title br {
+    display: none;
+  }
+  .scroll-tabs-varros .items {
+    margin-top: 32px;
+  }
+}
+@media only screen and (max-width: 950px) {
+  .scroll-tabs-varros {
+    padding: 60px 0;
+  }
+  .scroll-tabs-varros .top-title {
+    font-size: 24px;
+  }
+  .scroll-tabs-varros .top-title br {
+    display: block;
+  }
+  .scroll-tabs-varros .items {
+    margin-top: 32px;
+    height: auto;
+    flex-direction: column;
+  }
+  .scroll-tabs-varros .items .item {
+    height: auto;
+    flex-direction: column;
+    border-left: none;
+    border-top: 1px solid #d2d0cc;
+  }
+  .scroll-tabs-varros .items .item .images {
+    gap: 8px;
+    margin-top: 20px;
+  }
+  .scroll-tabs-varros .items .item .images img {
+    height: 200px;
+  }
+  .scroll-tabs-varros .items .item .part-left {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    padding: 20px;
+  }
+  .scroll-tabs-varros .items .item .part-left .circle {
+    margin-top: 0;
+  }
+  .scroll-tabs-varros .items .item .part-left .title {
+    writing-mode: horizontal-tb;
+    text-orientation: initial;
+    transform: rotate(0);
+    font-size: 16px;
+  }
+  .scroll-tabs-varros .items .item .part-right {
+    padding: 0 20px;
+    flex: 0 0 auto;
+    width: 100%;
+    overflow: hidden;
+    min-height: 0;
+  }
+  .scroll-tabs-varros .items .item .part-right .title {
+    font-size: 20px;
+  }
+  .scroll-tabs-varros .items .item .part-right .text {
+    margin-top: 8px;
+    font-size: 14px;
+  }
+  .scroll-tabs-varros .items .item:first-child .part-right {
+    padding: 20px 20px;
+  }
+}/*# sourceMappingURL=tabs-scroll.css.map */

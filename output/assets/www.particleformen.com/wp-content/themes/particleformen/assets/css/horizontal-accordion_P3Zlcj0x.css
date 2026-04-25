@@ -1,0 +1,204 @@
+section.horizontal-accordion {
+  padding: 120px 0;
+  background: #14161F;
+}
+section.horizontal-accordion .section-inner {
+  padding: 0 20px;
+  margin: auto;
+  max-width: 1600px;
+}
+section.horizontal-accordion .section-inner > .title {
+  font-family: "Libre Bodoni";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: #FFFFFF;
+}
+section.horizontal-accordion .accordion {
+  display: flex;
+  gap: 32px;
+  margin-top: 40px;
+}
+section.horizontal-accordion .accordion .item {
+  height: 640px;
+  position: relative;
+  flex: 1;
+  border-radius: 6px;
+  overflow: hidden;
+  transition: 0.5s;
+  cursor: pointer;
+}
+section.horizontal-accordion .accordion .item .image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  filter: grayscale(1);
+  transition: 0.5s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+section.horizontal-accordion .accordion .item .image img {
+  height: 100%;
+  width: auto;
+  max-width: none;
+}
+section.horizontal-accordion .accordion .item .image:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 57.07%, rgba(28, 30, 32, 0.36) 80.97%, rgba(0, 0, 0, 0.6) 100%);
+}
+section.horizontal-accordion .accordion .item .text {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 32px;
+  transition: 0.5s;
+  opacity: 0;
+}
+section.horizontal-accordion .accordion .item .text .quote {
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 1.5;
+  color: #FFFFFF;
+  transition: 0.5s;
+  transition-delay: 0.4s;
+  opacity: 0;
+  transform: translateY(20px);
+}
+section.horizontal-accordion .accordion .item .text .name {
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #FFFFFF;
+  margin-top: 16px;
+  transition: 0.5s;
+  transition-delay: 0.6s;
+  opacity: 0;
+  transform: translateY(20px);
+}
+section.horizontal-accordion .accordion .item.active {
+  flex: 2.5;
+}
+section.horizontal-accordion .accordion .item.active .image {
+  filter: grayscale(0);
+}
+section.horizontal-accordion .accordion .item.active .text {
+  opacity: 1;
+}
+section.horizontal-accordion .accordion .item.active .text .quote {
+  opacity: 1;
+  transform: translateY(0px);
+}
+section.horizontal-accordion .accordion .item.active .text .name {
+  opacity: 1;
+  transform: translateY(0px);
+}
+
+section.horizontal-accordion-mobile {
+  padding: 60px 0;
+  background: #14161F;
+}
+section.horizontal-accordion-mobile > .title {
+  font-family: "Libre Bodoni";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 26px;
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  text-align: center;
+}
+section.horizontal-accordion-mobile .item {
+  height: 500px;
+  position: relative;
+  flex: 1;
+  border-radius: 6px;
+  overflow: hidden;
+  transition: 0.5s;
+  cursor: pointer;
+}
+section.horizontal-accordion-mobile .item .image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  filter: grayscale(1);
+  transition: 0.5s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+section.horizontal-accordion-mobile .item .image img {
+  height: 100%;
+  width: auto;
+  max-width: none;
+}
+section.horizontal-accordion-mobile .item .image:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 57.07%, rgba(28, 30, 32, 0.36) 80.97%, rgba(0, 0, 0, 0.6) 100%);
+}
+section.horizontal-accordion-mobile .item .text {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 24px 16px;
+  transition: 0.5s;
+  opacity: 0;
+}
+section.horizontal-accordion-mobile .item .text .quote {
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #FFFFFF;
+}
+section.horizontal-accordion-mobile .item .text .name {
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #FFFFFF;
+  margin-top: 16px;
+}
+section.horizontal-accordion-mobile .swiper-container {
+  margin-top: 32px;
+}
+section.horizontal-accordion-mobile .swiper-container .swiper-wrapper .swiper-slide.swiper-slide-active .item .image {
+  filter: grayscale(0);
+}
+section.horizontal-accordion-mobile .swiper-container .swiper-wrapper .swiper-slide.swiper-slide-active .item .text {
+  opacity: 1;
+}
+
+/*# sourceMappingURL=horizontal-accordion.css.map */

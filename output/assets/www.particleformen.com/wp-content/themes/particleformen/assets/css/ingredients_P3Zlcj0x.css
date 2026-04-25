@@ -1,0 +1,120 @@
+.ingredients {
+  padding: 226px 0 197px;
+  position: relative;
+  overflow: hidden;
+}
+@media (max-width: 1440px) {
+  .ingredients {
+    padding: 226px 20px 197px;
+  }
+}
+@media (max-width: 576px) {
+  .ingredients {
+    padding: 46px 20px 64px;
+  }
+}
+.ingredients .swiper-pagination {
+  margin: 30px 0;
+}
+.ingredients h2 {
+  font-size: 90px;
+  margin-bottom: 19px;
+}
+@media (max-width: 576px) {
+  .ingredients h2 {
+    font-size: 45px;
+    margin-bottom: 32px;
+  }
+}
+.ingredients p {
+  font-size: 18px;
+  max-width: 657px;
+}
+.ingredients__wrapper {
+  margin-top: 78px;
+  margin-bottom: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 60px;
+  max-width: 1087px;
+  margin-left: auto;
+  margin-right: auto;
+}
+@media (max-width: 576px) {
+  .ingredients__wrapper {
+    display: none;
+  }
+}
+.ingredients__wrapper.mobile {
+  display: none;
+}
+@media (max-width: 576px) {
+  .ingredients__wrapper.mobile {
+    display: block;
+  }
+}
+.ingredients__item {
+  width: calc(25% - 46px);
+}
+@media (max-width: 992px) {
+  .ingredients__item {
+    width: calc(25% - 58px);
+  }
+}
+@media (max-width: 768px) {
+  .ingredients__item {
+    width: calc(33.3% - 52px);
+  }
+}
+@media (max-width: 625px) {
+  .ingredients__item {
+    width: calc(50% - 39px);
+  }
+}
+@media (max-width: 481px) {
+  .ingredients__item {
+    width: 100%;
+  }
+}
+.ingredients__item img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-left: auto;
+  margin-right: auto;
+}
+.ingredients__item h3 {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 133.7%;
+  text-align: center;
+  text-transform: capitalize;
+  color: #222A58;
+  margin: 9px 0 19px;
+}
+html[lang=de-DE] .ingredients__item h3 {
+  text-transform: none;
+}
+html[lang=ja] .ingredients__item h3 {
+  text-align: left;
+}
+@media (max-width: 576px) {
+  html[lang=ja] .ingredients__item h3 {
+    text-align: center;
+  }
+}
+.ingredients__item p {
+  font-size: 18px;
+  line-height: 133.7%;
+  text-align: center;
+  color: #222A58;
+  max-width: 320px;
+  margin-left: auto;
+  margin-right: auto;
+}
+html[lang=ja] .ingredients__item p {
+  text-align: left;
+}
+
+/*# sourceMappingURL=ingredients.css.map */

@@ -1,0 +1,344 @@
+.page-header-placeholder {
+  background: #14161f;
+  height: 100vh;
+  position: relative;
+}
+.page-header-placeholder:after {
+  content: "";
+  width: 40px;
+  height: 40px;
+  border: 3px solid #7a81ad;
+  border-bottom-color: transparent;
+  border-radius: 50%;
+  display: inline-block;
+  box-sizing: border-box;
+  animation: rotation-loading 1s linear infinite;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) rotate(0deg);
+}
+
+.page-header {
+  position: relative;
+  height: 100vh;
+  color: #ffffff;
+  background: #14161f;
+}
+.page-header .section {
+  max-width: 1420px;
+  margin: 0 auto;
+}
+@media (max-width: 1310px) {
+  .page-header .section {
+    padding: 0 20px;
+  }
+}
+.page-header h1,
+.page-header h2,
+.page-header h3,
+.page-header h4 {
+  font-family: "Libre Bodoni", cursive;
+  text-transform: uppercase;
+  font-weight: 400;
+}
+.page-header h1 {
+  font-size: 85px;
+  line-height: 1.1;
+  font-weight: 400;
+}
+.page-header h2 {
+  font-size: 40px;
+  line-height: 48px;
+}
+.page-header h3 {
+  font-size: 24px;
+}
+.page-header p {
+  font-size: 22px;
+  line-height: 1.5;
+  font-weight: 400;
+}
+.page-header a {
+  font-size: 20px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+.page-header .block-sub-text {
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  text-transform: uppercase;
+  color: #ffffff;
+  letter-spacing: 0.009em;
+  margin-top: 16px;
+}
+@media (max-width: 576px) {
+  .page-header h1 {
+    font-size: 47px;
+    line-height: 1.25;
+  }
+  .page-header h2 {
+    font-size: 24px;
+    line-height: 32px;
+  }
+  .page-header h3 {
+    font-size: 16px;
+  }
+  .page-header p {
+    font-size: 16px;
+    line-height: 1.4;
+    margin: 20px 0;
+  }
+  .page-header a {
+    font-size: 16px;
+  }
+}
+.page-header .rating-block {
+  color: #fff;
+  height: 30px;
+}
+.page-header .rating-block a {
+  color: #fff;
+  display: inline-block;
+}
+.page-header .rating-block .product-cart__reviews {
+  align-items: center;
+}
+.page-header .bg-image {
+  width: 100%;
+  height: 100vh;
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  z-index: 1;
+  overflow: hidden;
+}
+.page-header .bg-image img,
+.page-header .bg-image video {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.page-header .content-block {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.page-header .content-block .main-content,
+.page-header .content-block .sub-content {
+  z-index: 10;
+}
+.page-header .content-block .main-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 100%;
+}
+.page-header .content-block .main-content .left-block {
+  margin-top: -210px;
+}
+.page-header .content-block .main-content .left-block .block-title {
+  line-height: 1.1;
+  text-transform: uppercase;
+  height: 100%;
+  max-width: 503px;
+  margin-bottom: 10px;
+}
+.page-header .content-block .sub-content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  height: 100%;
+  max-width: 472px;
+  justify-content: flex-end;
+  padding-bottom: 60px;
+}
+.page-header .content-block .sub-content .content-subtitle p {
+  margin-top: 25px;
+}
+.page-header .content-block .sub-content .content-subtitle p:first-child {
+  margin-top: 0;
+}
+.page-header .content-block .sub-content .header-button {
+  background: #ffffff;
+  color: #09152b;
+  padding: 19px 32px;
+  width: -moz-fit-content;
+  width: fit-content;
+  border-radius: 6px;
+}
+.page-header .content-block-mobile {
+  display: flex;
+  flex-direction: column;
+  height: 95%;
+  justify-content: flex-end;
+  padding: 20px;
+}
+.page-header .content-block-mobile .main-content-mobile,
+.page-header .content-block-mobile .sub-content-mobile {
+  z-index: 10;
+}
+.page-header .content-block-mobile .main-content-mobile .block-title {
+  text-transform: none;
+}
+.page-header .content-block-mobile .main-content-mobile .product-cart__reviews {
+  margin: 10px 0;
+}
+.page-header .content-block-mobile .sub-content-mobile {
+  padding-bottom: 30px;
+}
+.page-header .content-block-mobile .sub-content-mobile .content-subtitle {
+  margin: 15px 0;
+}
+.page-header .content-block-mobile .sub-content-mobile .header-button {
+  background: #ffffff;
+  color: #09152b;
+  padding: 19px;
+  display: flex;
+  border-radius: 6px;
+  justify-content: center;
+}
+@media (max-width: 992px) {
+  .page-header .content-block {
+    flex-direction: column;
+  }
+  .page-header .content-block .main-content {
+    flex-direction: column;
+    justify-content: flex-end;
+  }
+  .page-header .content-block .sub-content {
+    align-items: center;
+    max-width: 500px;
+  }
+}
+@media (max-width: 576px) {
+  .page-header .bg-image {
+    height: 95vh;
+  }
+}
+.page-header.varros-style {
+  background: #f1eee9;
+}
+.page-header.varros-style .block-title {
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 700;
+}
+.page-header.varros-style .content-block-mobile {
+  justify-content: space-between;
+  padding-top: 20vh;
+}
+@media only screen and (max-width: 950px) {
+  .page-header.varros-style .sub-content-mobile br {
+    display: none;
+  }
+  .page-header.varros-style .sub-content-mobile strong {
+    font-weight: 600;
+    font-size: 20px;
+  }
+  .page-header.varros-style .sub-content-mobile p {
+    font-size: 14px;
+  }
+}
+.page-header.sunscreen-style p {
+  font-weight: 300;
+  font-size: 20px;
+  font-weight: 600;
+}
+.page-header.sunscreen-style a {
+  font-weight: 700;
+}
+.page-header.sunscreen-style .section {
+  max-width: 1725px;
+}
+.page-header.sunscreen-style .content-block {
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  padding-left: 48px;
+}
+.page-header.sunscreen-style .content-block .sub-content {
+  height: auto;
+  width: auto;
+}
+.page-header.sunscreen-style .content-block .sub-content .header-button {
+  background: #ff5100;
+  width: 100%;
+  text-align: center;
+  color: #fff;
+  transition: 0.25s;
+}
+.page-header.sunscreen-style .content-block .sub-content .header-button:hover {
+  background: rgba(255, 81, 0, 0.8);
+}
+.page-header.sunscreen-style .content-block .main-content {
+  height: auto;
+  width: auto;
+}
+.page-header.sunscreen-style .content-block .main-content .left-block {
+  margin: 0;
+}
+.page-header.sunscreen-style .content-block .main-content .left-block .block-title {
+  font-size: 64px;
+  text-transform: none;
+  max-width: 670px;
+}
+@media (max-width: 576px) {
+  .page-header.sunscreen-style .content-block .main-content .left-block .block-title {
+    font-size: 28px;
+  }
+}
+@media only screen and (max-width: 950px) {
+  .page-header.sunscreen-style {
+    max-height: 750px;
+  }
+  .page-header.sunscreen-style .bg-image {
+    height: 100%;
+    padding-top: 34px;
+  }
+  .page-header.sunscreen-style .bg-image img {
+    height: 100%;
+    -o-object-position: top center;
+       object-position: top center;
+  }
+  .page-header.sunscreen-style .content-block-mobile {
+    justify-content: flex-end;
+    height: 100%;
+  }
+  .page-header.sunscreen-style .content-block-mobile .sub-content-mobile {
+    padding-bottom: 0px;
+  }
+  .page-header.sunscreen-style .content-block-mobile .sub-content-mobile p {
+    font-size: 16px;
+    padding-right: 60px;
+    font-weight: 600;
+  }
+  .page-header.sunscreen-style .content-block-mobile .sub-content-mobile strong {
+    font-weight: 700;
+  }
+  .page-header.sunscreen-style .content-block-mobile .sub-content-mobile .header-button {
+    background: #ff5100;
+    width: 100%;
+    text-align: center;
+    color: #fff;
+    transition: 0.25s;
+    padding: 14px;
+  }
+  .page-header.sunscreen-style .content-block-mobile .sub-content-mobile .header-button:hover {
+    background: rgba(255, 81, 0, 0.8);
+  }
+  .page-header.sunscreen-style a {
+    font-size: 15px;
+  }
+  .page-header.sunscreen-style h1 {
+    font-size: 28px;
+  }
+}/*# sourceMappingURL=gravite-header-block.css.map */

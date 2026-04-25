@@ -1,0 +1,136 @@
+.rtl .specifically__wrapper {
+  justify-content: flex-start;
+}
+
+.specifically {
+  position: relative;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: right bottom;
+  z-index: 1;
+}
+@media (max-width: 1024px) {
+  .specifically {
+    padding: 41px 0;
+  }
+}
+@media (max-width: 768px) {
+  .specifically {
+    background-size: contain;
+  }
+}
+.specifically__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  height: 1089px;
+}
+@media (max-width: 1600px) {
+  .specifically__wrapper {
+    height: 830px;
+  }
+}
+@media (max-width: 1024px) {
+  .specifically__wrapper {
+    justify-content: flex-start;
+    height: auto;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+.specifically__wrapper h2 {
+  font-size: 110px;
+  margin-bottom: 30px;
+}
+@media (max-width: 1600px) {
+  .specifically__wrapper h2 {
+    font-size: 90px;
+  }
+}
+@media (max-width: 1440px) {
+  .specifically__wrapper h2 {
+    font-size: 75px;
+  }
+}
+@media (max-width: 1200px) {
+  .specifically__wrapper h2 {
+    font-size: 60px;
+  }
+}
+@media (max-width: 481px) {
+  .specifically__wrapper h2 {
+    font-size: 45px;
+  }
+}
+html[lang=ja] .specifically__wrapper h2 {
+  font-size: 93px;
+}
+@media (max-width: 1600px) {
+  html[lang=ja] .specifically__wrapper h2 {
+    font-size: 90px;
+  }
+}
+@media (max-width: 1440px) {
+  html[lang=ja] .specifically__wrapper h2 {
+    font-size: 75px;
+  }
+}
+@media (max-width: 1200px) {
+  html[lang=ja] .specifically__wrapper h2 {
+    font-size: 60px;
+  }
+}
+@media (max-width: 481px) {
+  html[lang=ja] .specifically__wrapper h2 {
+    font-size: 34px;
+  }
+}
+.specifically__wrapper p {
+  margin-bottom: 30px;
+  color: #000;
+}
+@media (max-width: 1200px) {
+  .specifically__wrapper p {
+    font-size: 17px;
+  }
+}
+@media (max-width: 481px) {
+  .specifically__wrapper p {
+    font-size: 15px;
+    margin-bottom: 10px;
+  }
+}
+.specifically__wrapper img {
+  position: absolute;
+  z-index: -1;
+  left: -200px;
+  top: -98px;
+  mix-blend-mode: multiply;
+}
+@media (max-width: 1600px) {
+  .specifically__wrapper img {
+    left: 0;
+    top: 35px;
+    max-width: 650px;
+  }
+}
+@media (max-width: 1440px) {
+  .specifically__wrapper img {
+    left: -215px;
+    max-width: 550px;
+  }
+}
+@media (max-width: 1024px) {
+  .specifically__wrapper img {
+    display: none;
+  }
+}
+.specifically__content {
+  max-width: 700px;
+}
+@media (max-width: 1200px) {
+  .specifically__content {
+    max-width: 500px;
+    margin-right: 50px;
+  }
+}/*# sourceMappingURL=specifically.css.map */

@@ -1,0 +1,205 @@
+.clinical-trial {
+  width: 100%;
+}
+.clinical-trial .clinical-trial-wrapper {
+  margin: 120px auto 20px;
+  max-width: 1250px;
+}
+@media (max-width: 768px) {
+  .clinical-trial .clinical-trial-wrapper {
+    margin-top: 70px;
+  }
+}
+.clinical-trial .clinical-trial-wrapper .subtitle {
+  font-weight: 400;
+  text-align: center;
+  font-size: 18px;
+  margin-top: 35px;
+}
+@media (max-width: 768px) {
+  .clinical-trial .clinical-trial-wrapper .subtitle {
+    font-size: 14px;
+    margin-top: 20px;
+  }
+}
+.clinical-trial .clinical-trial-wrapper h2 {
+  text-align: center;
+}
+.clinical-trial .clinical-trial-wrapper .clinical-trial__blocks {
+  margin: 0 auto;
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  gap: 4%;
+  margin-top: 70px;
+}
+@media (max-width: 768px) {
+  .clinical-trial .clinical-trial-wrapper .clinical-trial__blocks {
+    flex-wrap: wrap;
+    margin-top: 30px;
+  }
+}
+.clinical-trial .clinical-trial-wrapper .clinical-trial__blocks h4 {
+  color: #0038B1;
+  font-size: 70px;
+  line-height: 170%;
+  font-weight: 800;
+}
+@media (max-width: 1310px) {
+  .clinical-trial .clinical-trial-wrapper .clinical-trial__blocks h4 {
+    font-size: 40px;
+  }
+}
+@media (max-width: 768px) {
+  .clinical-trial .clinical-trial-wrapper .clinical-trial__blocks h4 {
+    font-size: 33px;
+  }
+}
+.clinical-trial .clinical-trial-wrapper .clinical-trial__blocks p {
+  font-size: 30px;
+  line-height: 130%;
+}
+@media (max-width: 1600px) {
+  .clinical-trial .clinical-trial-wrapper .clinical-trial__blocks p {
+    font-size: 22px;
+  }
+}
+@media (max-width: 1310px) {
+  .clinical-trial .clinical-trial-wrapper .clinical-trial__blocks p {
+    font-size: 20px;
+  }
+}
+@media (max-width: 768px) {
+  .clinical-trial .clinical-trial-wrapper .clinical-trial__blocks p {
+    font-size: 17px;
+  }
+}
+.clinical-trial .clinical-trial-wrapper .clinical-trial__blocks > div {
+  width: 33%;
+}
+@media (max-width: 768px) {
+  .clinical-trial .clinical-trial-wrapper .clinical-trial__blocks > div {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+}
+.clinical-trial .odometer.odometer-auto-theme, .clinical-trial .odometer.odometer-theme-default {
+  display: inline-block;
+  vertical-align: middle;
+  *vertical-align: auto;
+  *zoom: 1;
+  *display: inline;
+  position: relative;
+}
+.clinical-trial .odometer.odometer-auto-theme .odometer-digit, .clinical-trial .odometer.odometer-theme-default .odometer-digit {
+  display: inline-block;
+  vertical-align: middle;
+  *vertical-align: auto;
+  *zoom: 1;
+  *display: inline;
+  position: relative;
+}
+.clinical-trial .odometer.odometer-auto-theme .odometer-digit .odometer-digit-spacer, .clinical-trial .odometer.odometer-theme-default .odometer-digit .odometer-digit-spacer {
+  display: inline-block;
+  vertical-align: middle;
+  *vertical-align: auto;
+  *zoom: 1;
+  *display: inline;
+  visibility: hidden;
+}
+.clinical-trial .odometer.odometer-auto-theme .odometer-digit .odometer-digit-inner, .clinical-trial .odometer.odometer-theme-default .odometer-digit .odometer-digit-inner {
+  text-align: left;
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+}
+.clinical-trial .odometer.odometer-auto-theme .odometer-digit .odometer-ribbon, .clinical-trial .odometer.odometer-theme-default .odometer-digit .odometer-ribbon {
+  display: block;
+}
+.clinical-trial .odometer.odometer-auto-theme .odometer-digit .odometer-ribbon-inner, .clinical-trial .odometer.odometer-theme-default .odometer-digit .odometer-ribbon-inner {
+  display: block;
+  -webkit-backface-visibility: hidden;
+}
+.clinical-trial .odometer.odometer-auto-theme .odometer-digit .odometer-value, .clinical-trial .odometer.odometer-theme-default .odometer-digit .odometer-value {
+  display: block;
+  -webkit-transform: translateZ(0);
+}
+.clinical-trial .odometer.odometer-auto-theme .odometer-digit .odometer-value.odometer-last-value, .clinical-trial .odometer.odometer-theme-default .odometer-digit .odometer-value.odometer-last-value {
+  position: absolute;
+}
+.clinical-trial .odometer.odometer-auto-theme.odometer-animating-up .odometer-ribbon-inner, .clinical-trial .odometer.odometer-theme-default.odometer-animating-up .odometer-ribbon-inner {
+  -webkit-transition: -webkit-transform 2s;
+  -moz-transition: -moz-transform 2s;
+  -ms-transition: -ms-transform 2s;
+  -o-transition: -o-transform 2s;
+  transition: transform 2s;
+}
+.clinical-trial .odometer.odometer-auto-theme.odometer-animating-up.odometer-animating .odometer-ribbon-inner, .clinical-trial .odometer.odometer-theme-default.odometer-animating-up.odometer-animating .odometer-ribbon-inner {
+  -webkit-transform: translateY(-100%);
+  -moz-transform: translateY(-100%);
+  -ms-transform: translateY(-100%);
+  -o-transform: translateY(-100%);
+  transform: translateY(-100%);
+}
+.clinical-trial .odometer.odometer-auto-theme.odometer-animating-down .odometer-ribbon-inner, .clinical-trial .odometer.odometer-theme-default.odometer-animating-down .odometer-ribbon-inner {
+  -webkit-transform: translateY(-100%);
+  -moz-transform: translateY(-100%);
+  -ms-transform: translateY(-100%);
+  -o-transform: translateY(-100%);
+  transform: translateY(-100%);
+}
+.clinical-trial .odometer.odometer-auto-theme.odometer-animating-down.odometer-animating .odometer-ribbon-inner, .clinical-trial .odometer.odometer-theme-default.odometer-animating-down.odometer-animating .odometer-ribbon-inner {
+  -webkit-transition: -webkit-transform 2s;
+  -moz-transition: -moz-transform 2s;
+  -ms-transition: -ms-transform 2s;
+  -o-transition: -o-transform 2s;
+  transition: transform 2s;
+  -webkit-transform: translateY(0);
+  -moz-transform: translateY(0);
+  -ms-transform: translateY(0);
+  -o-transform: translateY(0);
+  transform: translateY(0);
+}
+.clinical-trial .odometer.odometer-auto-theme, .clinical-trial .odometer.odometer-theme-default {
+  font-family: "Helvetica Neue", sans-serif;
+  line-height: 1.1em;
+}
+.clinical-trial .odometer.odometer-auto-theme .odometer-value, .clinical-trial .odometer.odometer-theme-default .odometer-value {
+  text-align: center;
+}
+
+body.postid-1982431 .clinical-trial,
+body.postid-2236375 .clinical-trial,
+body.postid-2291790 .clinical-trial,
+body.postid-2237164 .clinical-trial {
+  background: #F2F5EB;
+  margin-top: 50px;
+}
+body.postid-1982431 .clinical-trial .clinical-trial-wrapper,
+body.postid-2236375 .clinical-trial .clinical-trial-wrapper,
+body.postid-2291790 .clinical-trial .clinical-trial-wrapper,
+body.postid-2237164 .clinical-trial .clinical-trial-wrapper {
+  margin: 120px auto;
+}
+body.postid-1982431 .clinical-trial .clinical-trial-wrapper .clinical-trial__title,
+body.postid-2236375 .clinical-trial .clinical-trial-wrapper .clinical-trial__title,
+body.postid-2291790 .clinical-trial .clinical-trial-wrapper .clinical-trial__title,
+body.postid-2237164 .clinical-trial .clinical-trial-wrapper .clinical-trial__title {
+  font-weight: 400;
+}
+body.postid-1982431 .clinical-trial .clinical-trial-wrapper h4,
+body.postid-2236375 .clinical-trial .clinical-trial-wrapper h4,
+body.postid-2291790 .clinical-trial .clinical-trial-wrapper h4,
+body.postid-2237164 .clinical-trial .clinical-trial-wrapper h4 {
+  color: #222A58;
+}
+
+.rtl .clinical-trial .clinical-trial-wrapper .clinical-trial__blocks h4 {
+  direction: ltr;
+}
+
+/*# sourceMappingURL=clinical-trial.css.map */

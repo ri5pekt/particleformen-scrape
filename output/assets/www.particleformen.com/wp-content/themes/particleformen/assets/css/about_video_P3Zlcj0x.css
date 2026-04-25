@@ -1,0 +1,44 @@
+.about-video {
+  display: flex;
+  justify-content: center;
+  margin-top: 57px;
+}
+@media (max-width: 992px) {
+  .about-video {
+    margin-top: 34px;
+  }
+}
+.about-video__wrapper {
+  position: relative;
+  padding-bottom: 34.34px;
+}
+.about-video__wrapper::after {
+  content: "";
+  width: 708px;
+  height: 65px;
+  position: absolute;
+  bottom: 0;
+  background: #000000;
+  opacity: 0.5;
+  filter: blur(140px);
+  left: 50%;
+  transform: translate(-50%, 0);
+  z-index: -1;
+}
+@media (max-width: 992px) {
+  .about-video iframe {
+    width: 585px;
+    height: 344px;
+  }
+}
+@media (max-width: 576px) {
+  .about-video iframe {
+    width: 390px;
+    height: 221px;
+  }
+}
+@media (max-width: 350px) {
+  .about-video iframe {
+    width: 320px;
+  }
+}/*# sourceMappingURL=about_video.css.map */

@@ -1,0 +1,223 @@
+section.slider-particle-men-v1 {
+  background: #f5f5f5;
+  padding: 0 20px;
+  padding-top: 120px;
+  padding-bottom: 75px;
+}
+section.slider-particle-men-v1.grid-layout .title {
+  text-align: left;
+}
+section.slider-particle-men-v1 .section-inner {
+  margin: auto;
+  max-width: 1360px;
+}
+section.slider-particle-men-v1 .title {
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 800;
+  font-size: 50px;
+  line-height: 1.25;
+  text-align: center;
+  text-transform: capitalize;
+  color: #050446;
+}
+section.slider-particle-men-v1 .title span {
+  color: #0038b1;
+}
+section.slider-particle-men-v1 .boxes {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+  margin-top: 80px;
+  justify-content: center;
+}
+section.slider-particle-men-v1 .boxes .box {
+  width: calc(33.33% - 22px);
+  height: auto;
+}
+@media only screen and (max-width: 950px) {
+  section.slider-particle-men-v1 .boxes {
+    margin-top: 40px;
+  }
+  section.slider-particle-men-v1 .boxes .box {
+    width: 100%;
+    max-width: 400px;
+  }
+}
+section.slider-particle-men-v1 .slider-men-v1 {
+  overflow: hidden;
+  margin-top: 60px;
+}
+section.slider-particle-men-v1 .slider-men-v1 .swiper-slide {
+  height: auto;
+}
+section.slider-particle-men-v1 .slider-men-v1 .swiper-scrollbar {
+  position: static;
+  margin-top: 50px;
+}
+section.slider-particle-men-v1 .slider-men-v1 .swiper-scrollbar .swiper-scrollbar-drag {
+  background: #0038b1;
+  cursor: pointer;
+}
+section.slider-particle-men-v1 .review {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  position: relative;
+}
+section.slider-particle-men-v1 .review .image {
+  height: 475px;
+  width: 100%;
+  position: relative;
+}
+section.slider-particle-men-v1 .review .image > img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+section.slider-particle-men-v1 .review .image video {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: 0;
+}
+section.slider-particle-men-v1 .review .image .video-progress {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 6px;
+  background: #0038b1;
+  width: 0%;
+  display: none;
+  z-index: 9;
+}
+section.slider-particle-men-v1 .review .image .button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-50%);
+  z-index: 9;
+  width: 80px;
+  height: 80px;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(15px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 100%;
+}
+section.slider-particle-men-v1 .review .image .button .play {
+  display: block;
+}
+section.slider-particle-men-v1 .review .image .button .pause {
+  display: none;
+}
+section.slider-particle-men-v1 .review .image .button-vol {
+  position: absolute;
+  top: auto;
+  bottom: 0;
+  left: auto;
+  right: 0;
+  transform: translateX(-50%) translateY(-50%);
+  z-index: 9;
+  width: 60px;
+  height: 60px;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(15px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 100%;
+}
+section.slider-particle-men-v1 .review .image .button-vol:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+section.slider-particle-men-v1 .review .image .button-vol .unmute,
+section.slider-particle-men-v1 .review .image .button-vol .mute {
+  width: 25px;
+  height: 25px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+section.slider-particle-men-v1 .review .image .button-vol .unmute {
+  display: block;
+}
+section.slider-particle-men-v1 .review .image .button-vol .mute {
+  display: none;
+}
+section.slider-particle-men-v1 .review.playing .image .button .play {
+  display: none;
+}
+section.slider-particle-men-v1 .review.playing .image .button .pause {
+  display: block;
+}
+section.slider-particle-men-v1 .review.playing .image .video-progress {
+  display: block;
+}
+section.slider-particle-men-v1 .review .text {
+  padding: 32px;
+  background: #fff;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.5;
+}
+section.slider-particle-men-v1 .review .text p {
+  font-size: inherit;
+}
+section.slider-particle-men-v1 .review .text .content {
+  flex-grow: 1;
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  color: #050446;
+}
+section.slider-particle-men-v1 .review .text .name {
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 20px;
+  color: #0038b1;
+  margin-top: 24px;
+}
+section.slider-particle-men-v1 .review .text .about {
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  color: #050446;
+  margin-top: 5px;
+}
+@media only screen and (max-width: 950px) {
+  section.slider-particle-men-v1 {
+    padding-top: 70px;
+  }
+  section.slider-particle-men-v1 .title {
+    font-size: 40px;
+  }
+  section.slider-particle-men-v1 .slider-men-v1 {
+    margin-top: 40px;
+  }
+  section.slider-particle-men-v1 .review .image {
+    height: 360px;
+  }
+  section.slider-particle-men-v1 .review .text {
+    padding: 16px;
+  }
+  section.slider-particle-men-v1 .review .text .content {
+    font-size: 18px;
+  }
+  section.slider-particle-men-v1 .review .text .name {
+    font-size: 18px;
+    margin-top: 18px;
+  }
+}/*# sourceMappingURL=slider-men-v1.css.map */

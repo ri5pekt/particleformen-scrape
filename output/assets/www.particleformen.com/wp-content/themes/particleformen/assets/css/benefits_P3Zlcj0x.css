@@ -1,0 +1,202 @@
+.benefits {
+  padding: 66px 0 151px;
+  position: relative;
+}
+@media (max-width: 1440px) {
+  .benefits {
+    padding: 66px 20px 151px;
+  }
+}
+@media (max-width: 481px) {
+  .benefits {
+    padding: 70px 20px 102px;
+  }
+}
+.benefits .image1 {
+  position: absolute;
+  width: 310px;
+  right: -112px;
+  bottom: 0;
+  z-index: -1;
+}
+@media (max-width: 481px) {
+  .benefits .image1 {
+    display: none;
+  }
+}
+.benefits__wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+@media (max-width: 1200px) {
+  .benefits__wrapper {
+    flex-wrap: wrap;
+    gap: 32px;
+  }
+}
+.benefits__body {
+  opacity: 0;
+  display: none;
+  transition: all 0.15s ease-in;
+}
+@media (max-width: 481px) {
+  .benefits__body {
+    opacity: 1;
+    display: block;
+  }
+}
+.benefits__body p {
+  font-weight: 500;
+  font-size: 15px;
+  max-width: 307px;
+  margin-left: auto;
+  margin-right: auto;
+}
+@media (max-width: 481px) {
+  .benefits__body p {
+    text-align: center;
+  }
+}
+@media (max-width: 350px) {
+  .benefits__body p {
+    font-size: 13px;
+  }
+}
+.benefits__head {
+  position: relative;
+  transition: all 0.15s ease-in;
+  display: block;
+  cursor: pointer;
+}
+@media (max-width: 481px) {
+  .benefits__head {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    position: inherit;
+  }
+}
+.benefits__head::before {
+  content: "";
+  width: 69px;
+  height: 69px;
+  border-radius: 50%;
+  background-color: rgba(39, 74, 153, 0.1);
+  position: absolute;
+  display: block;
+  transform: translate(0, 0);
+  transition: all 0.3s ease-in-out;
+}
+@media (max-width: 481px) {
+  .benefits__head::before {
+    width: 220px;
+    height: 220px;
+    left: auto;
+    transform: translate(145px, -17px);
+  }
+}
+.benefits__item {
+  overflow: hidden;
+  position: relative;
+  background: #FFFFFF;
+  border: 1px solid rgba(0, 19, 67, 0.2);
+  border-radius: 42px;
+  width: 465px;
+  min-height: 304px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  transition: box-shadow 0.15s ease-in;
+}
+@media (max-width: 1440px) {
+  .benefits__item {
+    width: 366px;
+    min-height: 261px;
+  }
+}
+@media (max-width: 1200px) {
+  .benefits__item {
+    width: 350px;
+    height: 252px;
+  }
+}
+@media (max-width: 481px) {
+  .benefits__item {
+    padding: 20px;
+    align-items: center;
+    gap: 18px;
+  }
+}
+.benefits__item img {
+  width: 102px;
+  height: 102px;
+  margin-left: auto;
+  margin-right: auto;
+}
+@media (max-width: 481px) {
+  .benefits__item img {
+    width: 40px;
+    height: 40px;
+  }
+}
+.benefits__item .benefits__head-title {
+  font-weight: 800;
+  font-size: 24px;
+  line-height: 113.7%;
+  text-align: center;
+  letter-spacing: 0.02em;
+  text-transform: capitalize;
+}
+@media (max-width: 1440px) {
+  .benefits__item .benefits__head-title {
+    font-size: 20px;
+  }
+}
+.benefits__item:hover, .benefits__item:focus-within {
+  gap: 35px;
+  align-items: center;
+  box-shadow: 0 84px 110px -79px rgba(39, 74, 153, 0.44);
+}
+@media (max-width: 1440px) {
+  .benefits__item:hover, .benefits__item:focus-within {
+    gap: 18px;
+  }
+}
+.benefits__item:hover .benefits__head, .benefits__item:focus-within .benefits__head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  position: inherit;
+}
+.benefits__item:hover .benefits__head::before, .benefits__item:focus-within .benefits__head::before {
+  width: 220px;
+  height: 220px;
+  left: auto;
+  transform: translate(193px, -19px);
+}
+@media (max-width: 1200px) {
+  .benefits__item:hover .benefits__head::before, .benefits__item:focus-within .benefits__head::before {
+    transform: translate(145px, -17px);
+  }
+}
+.benefits__item:hover img, .benefits__item:focus-within img {
+  width: 53px;
+  height: 53px;
+}
+@media (max-width: 1440px) {
+  .benefits__item:hover img, .benefits__item:focus-within img {
+    width: 40px;
+    height: 40px;
+  }
+}
+.benefits__item:hover .benefits__body, .benefits__item:focus-within .benefits__body {
+  opacity: 1;
+  display: block;
+}
+.benefits__item .benefits__body--open {
+  opacity: 1;
+  display: block;
+}/*# sourceMappingURL=benefits.css.map */

@@ -1,0 +1,129 @@
+.insta-block {
+  position: relative;
+}
+
+.insta-block__molecule-one {
+  position: absolute;
+  left: 0;
+  top: -77px;
+  z-index: -1;
+}
+
+.insta-block__molecule-two {
+  position: absolute;
+  bottom: 140px;
+  left: 33%;
+  z-index: -1;
+}
+
+.insta-block__wrapper {
+  width: 100%;
+  max-width: 1721px;
+  margin: 0 auto;
+  display: flex;
+  gap: 155px;
+}
+
+.insta-block__title {
+  margin-left: auto;
+  margin-top: 8%;
+}
+.insta-block__title h2 {
+  font-size: 130px;
+  line-height: 92.7%;
+}
+
+.insta-block__sub-title {
+  font-weight: 200;
+  font-size: 25px;
+  line-height: 133.7%;
+  text-transform: capitalize;
+  color: #30312C;
+  margin-bottom: 105px;
+}
+html[lang=de-DE] .insta-block__sub-title {
+  text-transform: none;
+}
+.insta-block__sub-title span {
+  font-weight: 700;
+  color: #58af70;
+}
+
+.insta-block video {
+  margin-left: auto;
+  max-width: 750px;
+  height: 100%;
+}
+
+@media (max-width: 1600px) {
+  .insta-block__wrapper {
+    padding: 0 20px;
+  }
+  .insta-block__title h2 {
+    font-size: 90px;
+  }
+}
+@media (max-width: 1440px) {
+  .insta-block__title h2 {
+    font-size: 75px;
+  }
+  .insta-block video {
+    width: 600px;
+  }
+  .insta-block__molecule-two {
+    left: 20%;
+    bottom: 55px;
+  }
+}
+@media (max-width: 1140px) {
+  .insta-block video {
+    width: 500px;
+  }
+  .insta-block__title h2 {
+    font-size: 65px;
+  }
+  .insta-block__molecule-one {
+    width: 150px;
+  }
+}
+@media (max-width: 992px) {
+  .insta-block__wrapper {
+    flex-direction: column;
+    gap: 90px;
+  }
+  .insta-block__title {
+    margin-left: 0;
+  }
+  .insta-block__sub-title {
+    margin-bottom: 40px;
+  }
+  .insta-block video {
+    margin-right: auto;
+    width: 730px;
+  }
+  .insta-block__molecule-two {
+    display: none;
+  }
+}
+@media (max-width: 768px) {
+  .insta-block video {
+    width: 100%;
+  }
+}
+@media (max-width: 600px) {
+  .insta-block__title h2 {
+    font-size: 45px;
+  }
+  .insta-block__molecule-one {
+    display: none;
+  }
+  .insta-block__wrapper {
+    align-items: flex-start;
+  }
+  .insta-block__sub-title {
+    display: none;
+  }
+  .insta-block__wrapper {
+    gap: 50px;
+  }
+}/*# sourceMappingURL=instagram.css.map */

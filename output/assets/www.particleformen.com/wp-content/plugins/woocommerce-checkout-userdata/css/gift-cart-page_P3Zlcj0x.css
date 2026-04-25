@@ -1,0 +1,121 @@
+.unlock-gift-data {
+  display: none;
+}
+
+.unlock-gift {
+  width: max-content;
+  margin: 20px auto 10px;
+  text-align: center;
+  cursor: pointer;
+  display: none;
+}
+.unlock-gift.unlock-gift-active {
+  display: block;
+}
+.unlock-gift p {
+  color: #0038B1;
+  font-size: 17px;
+  line-height: 130%;
+}
+@media only screen and (max-width: 720px) {
+  .unlock-gift p {
+    font-size: 15px;
+  }
+}
+.unlock-gift .line {
+  position: relative;
+  width: 300px;
+  height: 12px;
+  border-radius: 50px;
+  background-color: #EAEDF5;
+  margin: 15px 0 0 0;
+}
+@media only screen and (max-width: 720px) {
+  .unlock-gift .line {
+    height: 10px;
+    width: 270px;
+  }
+}
+.unlock-gift .line div {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  border-radius: 50px;
+  background-color: #0038B1;
+  transition: width 0.5s ease-in-out;
+  animation: animateWidth 1s linear forwards;
+}
+.unlock-gift .line span {
+  position: absolute;
+  right: -20px;
+  bottom: -20px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #0038B1;
+}
+@keyframes animateWidth {
+  0% {
+    width: 0;
+  }
+  100% {
+    width: var(--prog);
+  }
+}
+
+.shop-table-cart tbody tr.gift-item {
+  position: relative;
+}
+.shop-table-cart tbody tr.gift-item td {
+  border-color: #aae1c0;
+}
+.shop-table-cart tbody tr.gift-item td:first-child:before {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 50px;
+  background-color: #fff;
+  background-image: url(../images/gift-icon2.png);
+  background-repeat: no-repeat;
+  background-size: 50px;
+  position: absolute;
+  top: -14px;
+  left: 15px;
+}
+@media only screen and (max-width: 720px) {
+  .shop-table-cart tbody tr.gift-item td:first-child:before {
+    width: 30px;
+    height: 30px;
+    background-size: 30px;
+  }
+}
+.shop-table-cart tbody tr.gift-item .product-name .gift-text p {
+  color: #000;
+  font-size: 14px;
+  line-height: 130%;
+}
+@media only screen and (max-width: 720px) {
+  .shop-table-cart tbody tr.gift-item .product-name .gift-text p {
+    font-size: 11px;
+  }
+}
+.shop-table-cart tbody tr.gift-item .product-name .gift-text p span {
+  display: block;
+  font-weight: 600;
+}
+.shop-table-cart tbody tr.gift-item .product-price .amount {
+  display: flex;
+  justify-content: center;
+}
+.shop-table-cart tbody tr.gift-item .product-price .amount bdi {
+  color: #1AA15B;
+  text-transform: uppercase;
+}
+.shop-table-cart tbody tr.gift-item .product-price small {
+  display: none;
+}
+.shop-table-cart tbody tr.gift-item .product-remove a {
+  display: none;
+}
+
+/*# sourceMappingURL=gift-cart-page.css.map */

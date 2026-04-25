@@ -1,0 +1,138 @@
+.banner-blue {
+  position: relative;
+  background: linear-gradient(238.87deg, #222A58 39.74%, #222A58 81.91%);
+  display: flex;
+  justify-content: space-between;
+}
+@media (max-width: 768px) {
+  .banner-blue {
+    flex-direction: column-reverse;
+    margin-top: 100px;
+  }
+}
+.banner-blue .images1, .banner-blue .images2 {
+  position: absolute;
+  mix-blend-mode: multiply;
+}
+.banner-blue .images1 {
+  left: 40%;
+  top: 202px;
+}
+@media (max-width: 1200px) {
+  .banner-blue .images1 {
+    display: none;
+  }
+}
+@media (max-width: 768px) {
+  .banner-blue .images1 {
+    display: block;
+    width: 94px;
+    left: 0;
+    top: 288px;
+  }
+}
+.banner-blue .images2 {
+  right: 0;
+  bottom: 0;
+}
+@media (max-width: 768px) {
+  .banner-blue .images2 {
+    display: none;
+  }
+}
+.banner-blue > img {
+  margin-top: -155px;
+  height: auto;
+}
+@media (max-width: 1200px) {
+  .banner-blue > img {
+    max-width: 500px;
+    height: auto;
+  }
+}
+@media (max-width: 992px) {
+  .banner-blue > img {
+    max-width: 427px;
+    height: auto;
+  }
+}
+@media (max-width: 768px) {
+  .banner-blue > img {
+    margin-top: 0;
+  }
+}
+.banner-blue h2 {
+  font-size: 90px;
+}
+@media (max-width: 1200px) {
+  .banner-blue h2 {
+    font-size: 50px;
+  }
+}
+@media (max-width: 768px) {
+  .banner-blue h2 {
+    font-size: 35px;
+  }
+}
+.banner-blue h2 span {
+  display: block;
+}
+.banner-blue__content {
+  max-width: 500px;
+  margin-top: auto;
+  margin-bottom: auto;
+  color: #fff;
+  margin-right: 303px;
+  z-index: 2;
+}
+@media (max-width: 1440px) {
+  .banner-blue__content {
+    margin-right: 20px;
+  }
+}
+@media (max-width: 768px) {
+  .banner-blue__content {
+    margin-right: 0;
+    padding: 30px 15px 40px 15px;
+  }
+}
+.banner-blue__content p {
+  margin-top: 10px;
+  margin-bottom: 31px;
+}
+@media (max-width: 768px) {
+  .banner-blue__content p {
+    font-size: 14px;
+  }
+}
+@media (max-width: 768px) {
+  .banner-blue .btn-bluelight, .banner-blue a.btn-bluelight {
+    min-height: 45px;
+    font-size: 14px;
+    min-width: 160px;
+  }
+}
+.banner-blue.style2 {
+  margin-top: 50px;
+  min-height: 422px;
+}
+.banner-blue.style2 .style2-banner {
+  background-size: cover;
+  background-position: bottom left;
+  width: 770px;
+}
+@media (max-width: 1800px) {
+  .banner-blue.style2 .banner-blue__content {
+    padding-left: 50px;
+    margin-right: auto;
+  }
+  .banner-blue.style2 .images1 {
+    display: none;
+  }
+}
+@media (max-width: 768px) {
+  .banner-blue.style2 .style2-banner {
+    width: 100%;
+    height: 200px;
+  }
+}/*# sourceMappingURL=banner-blue.css.map */

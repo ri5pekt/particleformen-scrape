@@ -1,0 +1,124 @@
+section.submit-ticket {
+  padding: 72px 20px;
+  background: #f3f3f3;
+  z-index: 9;
+  position: relative;
+}
+@media only screen and (max-width: 768px) {
+  section.submit-ticket {
+    padding: 45px 20px;
+  }
+}
+
+.container-submit-ticket {
+  text-align: center;
+}
+.container-submit-ticket .subtitle {
+  font-size: 16px;
+  color: #050446;
+  margin-top: 10px;
+}
+.container-submit-ticket .live-chat-button {
+  background-color: #050446;
+  border-radius: 7px;
+  font-weight: 700;
+  color: #fff;
+  padding: 10px 40px;
+  font-size: 20px;
+  transition: 0.5s;
+  cursor: pointer;
+  border: none;
+  position: relative;
+  display: inline-block;
+  margin-top: 25px;
+}
+.container-submit-ticket .live-chat-button:hover {
+  background-color: #0038b1;
+}
+.container-submit-ticket form {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid #e2e7f1;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  margin: auto;
+  gap: 24px;
+  max-width: 675px;
+  margin-top: 25px;
+  text-align: left;
+}
+.container-submit-ticket form input,
+.container-submit-ticket form textarea,
+.container-submit-ticket form select {
+  border: 1px solid rgba(0, 19, 67, 0.08);
+  border-radius: 10px;
+  padding: 10px 10px;
+  width: 100% !important;
+}
+.container-submit-ticket form .form-group {
+  display: flex;
+  gap: 24px;
+}
+.container-submit-ticket form button {
+  background-color: #050446;
+  border-radius: 7px;
+  font-weight: 700;
+  color: #fff;
+  padding: 10px 40px;
+  font-size: 20px;
+  transition: 0.5s;
+  cursor: pointer;
+  outline: none;
+  border: none;
+  position: relative;
+}
+.container-submit-ticket form button:hover {
+  background-color: #0038b1;
+}
+.container-submit-ticket form button.loading {
+  opacity: 0.5;
+  pointer-events: none;
+}
+.container-submit-ticket form button.loading:after {
+  content: "";
+  width: 30px;
+  height: 30px;
+  border: 3px solid #fff;
+  border-bottom-color: transparent;
+  border-radius: 50%;
+  display: inline-block;
+  box-sizing: border-box;
+  animation: rotation-loading 1s linear infinite;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) rotate(0deg);
+}
+.container-submit-ticket .success-message {
+  display: none;
+  margin-top: 25px;
+}
+@media only screen and (max-width: 768px) {
+  .container-submit-ticket form {
+    gap: 16px;
+  }
+  .container-submit-ticket form .form-group {
+    flex-direction: column;
+    gap: 16px;
+  }
+}
+
+@keyframes rotation-loading {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+@media only screen and (max-width: 768px) {
+  iframe.tracking-page {
+    margin-bottom: -250px;
+  }
+}/*# sourceMappingURL=ticket.css.map */

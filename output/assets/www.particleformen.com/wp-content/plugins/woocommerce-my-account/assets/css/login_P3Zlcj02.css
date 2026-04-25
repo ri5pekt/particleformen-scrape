@@ -1,0 +1,618 @@
+.woocommerce-account:not(.pfm-rewards-view):not(.woocommerce-view-subscription) .woocommerce button:not(.btn-reset, .yotpo-button-style, .yotpo-action-button),
+.button-my-account,
+#button-my-account-shipping,
+#button-my-account-billing {
+  background: #0038b1;
+  border-radius: 8px;
+  padding: 15px 20px;
+  color: #fff;
+  font-weight: 700;
+  font-size: 20px;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+  height: auto;
+  width: -moz-max-content;
+  width: max-content;
+}
+@media (max-width: 768px) {
+  .woocommerce-account:not(.pfm-rewards-view):not(.woocommerce-view-subscription) .woocommerce button:not(.btn-reset, .yotpo-button-style, .yotpo-action-button),
+  .button-my-account,
+  #button-my-account-shipping,
+  #button-my-account-billing {
+    font-size: 15px;
+    padding: 15px;
+  }
+}
+.woocommerce-account:not(.pfm-rewards-view):not(.woocommerce-view-subscription) .woocommerce button:not(.btn-reset, .yotpo-button-style, .yotpo-action-button).fullwidth,
+.button-my-account.fullwidth,
+#button-my-account-shipping.fullwidth,
+#button-my-account-billing.fullwidth {
+  width: 100%;
+}
+.woocommerce-account:not(.pfm-rewards-view):not(.woocommerce-view-subscription) .woocommerce button:not(.btn-reset, .yotpo-button-style, .yotpo-action-button):hover,
+.button-my-account:hover,
+#button-my-account-shipping:hover,
+#button-my-account-billing:hover {
+  background: rgba(0, 56, 177, 0.9);
+}
+
+body {
+  background: url("../images/bg-particle.svg") 0 90px no-repeat rgba(34, 42, 88, 0.08);
+}
+@media (max-width: 768px) {
+  body {
+    background: #fff;
+  }
+}
+body.logged-in, body.woocommerce-checkout {
+  background: #fff;
+}
+
+.login-form.loading {
+  position: relative;
+  pointer-events: none;
+  opacity: 0.5;
+}
+.login-form.loading:after {
+  content: "";
+  width: 40px;
+  height: 40px;
+  border: 3px solid #788db9;
+  border-bottom-color: transparent;
+  border-radius: 50%;
+  display: inline-block;
+  box-sizing: border-box;
+  animation: rotation-loading 1s linear infinite;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) rotate(0deg);
+}
+@media (max-width: 768px) {
+  .login-form {
+    width: 100%;
+    overflow: hidden;
+  }
+}
+
+@keyframes rotation-loading {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+.login-form .button-close,
+.woocommerce .button-close {
+  font-size: 16px;
+  font-weight: 600;
+  color: #222a58;
+  cursor: pointer;
+  text-decoration: underline;
+  text-align: center;
+  margin: auto;
+  margin-top: 25px;
+}
+.login-form .button-close:hover,
+.woocommerce .button-close:hover {
+  text-decoration: none;
+}
+.login-form__form,
+.login-form .woocommerce-form-login,
+.login-form .lost_reset_password,
+.woocommerce__form,
+.woocommerce .woocommerce-form-login,
+.woocommerce .lost_reset_password {
+  position: relative;
+  width: 610px;
+  margin: 8% auto 11%;
+  padding: 70px 60px;
+  background: #fff;
+  box-shadow: 0 84px 110px -79px rgba(39, 74, 153, 0.44);
+  border-radius: 40px;
+  text-align: center;
+}
+.login-form__form #login.hide,
+.login-form .woocommerce-form-login #login.hide,
+.login-form .lost_reset_password #login.hide,
+.woocommerce__form #login.hide,
+.woocommerce .woocommerce-form-login #login.hide,
+.woocommerce .lost_reset_password #login.hide {
+  display: none;
+}
+.woocommerce-checkout .login-form__form,
+.woocommerce-checkout .login-form .woocommerce-form-login,
+.woocommerce-checkout .login-form .lost_reset_password,
+.woocommerce-checkout .woocommerce__form,
+.woocommerce-checkout .woocommerce .woocommerce-form-login,
+.woocommerce-checkout .woocommerce .lost_reset_password {
+  background: none;
+  box-shadow: none;
+  margin: 0 auto;
+  padding: 30px;
+}
+@media (max-width: 1600px) {
+  .login-form__form,
+  .login-form .woocommerce-form-login,
+  .login-form .lost_reset_password,
+  .woocommerce__form,
+  .woocommerce .woocommerce-form-login,
+  .woocommerce .lost_reset_password {
+    margin: 5% auto;
+  }
+}
+@media (max-width: 768px) {
+  .login-form__form,
+  .login-form .woocommerce-form-login,
+  .login-form .lost_reset_password,
+  .woocommerce__form,
+  .woocommerce .woocommerce-form-login,
+  .woocommerce .lost_reset_password {
+    width: 100%;
+    box-shadow: none;
+    background: none;
+    padding: 15% 10% 30%;
+  }
+}
+.login-form__form .login_cooldown_message,
+.login-form .woocommerce-form-login .login_cooldown_message,
+.login-form .lost_reset_password .login_cooldown_message,
+.woocommerce__form .login_cooldown_message,
+.woocommerce .woocommerce-form-login .login_cooldown_message,
+.woocommerce .lost_reset_password .login_cooldown_message {
+  width: 100%;
+  margin-top: 20px;
+  color: red;
+  font-size: 15px;
+  display: none;
+}
+.login-form__form .login_error_message,
+.login-form .woocommerce-form-login .login_error_message,
+.login-form .lost_reset_password .login_error_message,
+.woocommerce__form .login_error_message,
+.woocommerce .woocommerce-form-login .login_error_message,
+.woocommerce .lost_reset_password .login_error_message {
+  width: 100%;
+  margin-top: 20px;
+  color: red;
+  font-size: 15px;
+  display: none;
+}
+.login-form__form .login_error_message.blue,
+.login-form .woocommerce-form-login .login_error_message.blue,
+.login-form .lost_reset_password .login_error_message.blue,
+.woocommerce__form .login_error_message.blue,
+.woocommerce .woocommerce-form-login .login_error_message.blue,
+.woocommerce .lost_reset_password .login_error_message.blue {
+  color: #0038b1;
+}
+.my-account-popup .login-form__form .login_error_message,
+.my-account-popup .login-form .woocommerce-form-login .login_error_message,
+.my-account-popup .login-form .lost_reset_password .login_error_message,
+.my-account-popup .woocommerce__form .login_error_message,
+.my-account-popup .woocommerce .woocommerce-form-login .login_error_message,
+.my-account-popup .woocommerce .lost_reset_password .login_error_message {
+  top: 100px;
+}
+@media (max-width: 768px) {
+  .login-form__form .login_error_message,
+  .login-form .woocommerce-form-login .login_error_message,
+  .login-form .lost_reset_password .login_error_message,
+  .woocommerce__form .login_error_message,
+  .woocommerce .woocommerce-form-login .login_error_message,
+  .woocommerce .lost_reset_password .login_error_message {
+    position: relative;
+  }
+  .my-account-popup .login-form__form .login_error_message,
+  .my-account-popup .login-form .woocommerce-form-login .login_error_message,
+  .my-account-popup .login-form .lost_reset_password .login_error_message,
+  .my-account-popup .woocommerce__form .login_error_message,
+  .my-account-popup .woocommerce .woocommerce-form-login .login_error_message,
+  .my-account-popup .woocommerce .lost_reset_password .login_error_message {
+    top: auto;
+  }
+}
+.login-form__form h1,
+.login-form .woocommerce-form-login h1,
+.login-form .lost_reset_password h1,
+.woocommerce__form h1,
+.woocommerce .woocommerce-form-login h1,
+.woocommerce .lost_reset_password h1 {
+  text-align: center;
+  color: #0038b1;
+  font-size: 27px;
+  font-weight: 800;
+  margin-bottom: 45px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+@media (max-width: 768px) {
+  .login-form__form h1,
+  .login-form .woocommerce-form-login h1,
+  .login-form .lost_reset_password h1,
+  .woocommerce__form h1,
+  .woocommerce .woocommerce-form-login h1,
+  .woocommerce .lost_reset_password h1 {
+    font-size: 26px;
+    margin-bottom: 15px;
+  }
+}
+.login-form__form h1::first-letter,
+.login-form .woocommerce-form-login h1::first-letter,
+.login-form .lost_reset_password h1::first-letter,
+.woocommerce__form h1::first-letter,
+.woocommerce .woocommerce-form-login h1::first-letter,
+.woocommerce .lost_reset_password h1::first-letter {
+  font-size: 115%;
+}
+.login-form__form .popup-title,
+.login-form .woocommerce-form-login .popup-title,
+.login-form .lost_reset_password .popup-title,
+.woocommerce__form .popup-title,
+.woocommerce .woocommerce-form-login .popup-title,
+.woocommerce .lost_reset_password .popup-title {
+  text-align: center;
+  color: #0038b1;
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 35px;
+}
+.login-form__form .popup-title .user-email,
+.login-form__form .popup-title .number,
+.login-form .woocommerce-form-login .popup-title .user-email,
+.login-form .woocommerce-form-login .popup-title .number,
+.login-form .lost_reset_password .popup-title .user-email,
+.login-form .lost_reset_password .popup-title .number,
+.woocommerce__form .popup-title .user-email,
+.woocommerce__form .popup-title .number,
+.woocommerce .woocommerce-form-login .popup-title .user-email,
+.woocommerce .woocommerce-form-login .popup-title .number,
+.woocommerce .lost_reset_password .popup-title .user-email,
+.woocommerce .lost_reset_password .popup-title .number {
+  color: #4e8b5f;
+}
+.login-form__form input,
+.login-form .woocommerce-form-login input,
+.login-form .lost_reset_password input,
+.woocommerce__form input,
+.woocommerce .woocommerce-form-login input,
+.woocommerce .lost_reset_password input {
+  width: 100%;
+  padding: 15px 25px;
+  border: 1px solid #274a99;
+  border-radius: 8px;
+  outline: none;
+  color: #222a58;
+  font-weight: 400;
+  font-size: 20px;
+}
+@media (max-width: 768px) {
+  .login-form__form input,
+  .login-form .woocommerce-form-login input,
+  .login-form .lost_reset_password input,
+  .woocommerce__form input,
+  .woocommerce .woocommerce-form-login input,
+  .woocommerce .lost_reset_password input {
+    font-size: 15px;
+  }
+}
+.login-form__form input::-moz-placeholder, .login-form .woocommerce-form-login input::-moz-placeholder, .login-form .lost_reset_password input::-moz-placeholder, .woocommerce__form input::-moz-placeholder, .woocommerce .woocommerce-form-login input::-moz-placeholder, .woocommerce .lost_reset_password input::-moz-placeholder {
+  opacity: 0.7;
+}
+.login-form__form input::placeholder,
+.login-form .woocommerce-form-login input::placeholder,
+.login-form .lost_reset_password input::placeholder,
+.woocommerce__form input::placeholder,
+.woocommerce .woocommerce-form-login input::placeholder,
+.woocommerce .lost_reset_password input::placeholder {
+  opacity: 0.7;
+}
+.login-form__form p,
+.login-form .woocommerce-form-login p,
+.login-form .lost_reset_password p,
+.woocommerce__form p,
+.woocommerce .woocommerce-form-login p,
+.woocommerce .lost_reset_password p {
+  font-size: 16px;
+  font-weight: 600;
+  color: #222a58;
+  opacity: 1;
+  margin: 25px 0 45px;
+  text-align: center;
+}
+@media (max-width: 768px) {
+  .login-form__form p,
+  .login-form .woocommerce-form-login p,
+  .login-form .lost_reset_password p,
+  .woocommerce__form p,
+  .woocommerce .woocommerce-form-login p,
+  .woocommerce .lost_reset_password p {
+    font-size: 14px;
+    margin: 15px 0 45px;
+  }
+}
+.login-form__form p a,
+.login-form .woocommerce-form-login p a,
+.login-form .lost_reset_password p a,
+.woocommerce__form p a,
+.woocommerce .woocommerce-form-login p a,
+.woocommerce .lost_reset_password p a {
+  color: #222a58;
+  text-decoration: underline;
+}
+.login-form__form > img,
+.login-form .woocommerce-form-login > img,
+.login-form .lost_reset_password > img,
+.woocommerce__form > img,
+.woocommerce .woocommerce-form-login > img,
+.woocommerce .lost_reset_password > img {
+  position: absolute;
+  mix-blend-mode: multiply;
+  z-index: -1;
+  top: -125px;
+  right: -145px;
+}
+.woocommerce-checkout .login-form__form > img,
+.woocommerce-checkout .login-form .woocommerce-form-login > img,
+.woocommerce-checkout .login-form .lost_reset_password > img,
+.woocommerce-checkout .woocommerce__form > img,
+.woocommerce-checkout .woocommerce .woocommerce-form-login > img,
+.woocommerce-checkout .woocommerce .lost_reset_password > img {
+  display: none;
+}
+@media (max-width: 768px) {
+  .login-form__form > img,
+  .login-form .woocommerce-form-login > img,
+  .login-form .lost_reset_password > img,
+  .woocommerce__form > img,
+  .woocommerce .woocommerce-form-login > img,
+  .woocommerce .lost_reset_password > img {
+    max-width: 125px;
+    top: -40px;
+    right: -15px;
+  }
+}
+.login-form__form > img.bottom,
+.login-form .woocommerce-form-login > img.bottom,
+.login-form .lost_reset_password > img.bottom,
+.woocommerce__form > img.bottom,
+.woocommerce .woocommerce-form-login > img.bottom,
+.woocommerce .lost_reset_password > img.bottom {
+  top: auto;
+  right: auto;
+  bottom: -60px;
+  left: -180px;
+}
+@media (max-width: 768px) {
+  .login-form__form > img.bottom,
+  .login-form .woocommerce-form-login > img.bottom,
+  .login-form .lost_reset_password > img.bottom,
+  .woocommerce__form > img.bottom,
+  .woocommerce .woocommerce-form-login > img.bottom,
+  .woocommerce .lost_reset_password > img.bottom {
+    bottom: 0;
+    left: -15px;
+  }
+}
+.login-form__form .verify-block,
+.login-form .woocommerce-form-login .verify-block,
+.login-form .lost_reset_password .verify-block,
+.woocommerce__form .verify-block,
+.woocommerce .woocommerce-form-login .verify-block,
+.woocommerce .lost_reset_password .verify-block {
+  display: none;
+}
+.login-form__form .verify-block .user-email,
+.login-form__form .verify-block .number,
+.login-form .woocommerce-form-login .verify-block .user-email,
+.login-form .woocommerce-form-login .verify-block .number,
+.login-form .lost_reset_password .verify-block .user-email,
+.login-form .lost_reset_password .verify-block .number,
+.woocommerce__form .verify-block .user-email,
+.woocommerce__form .verify-block .number,
+.woocommerce .woocommerce-form-login .verify-block .user-email,
+.woocommerce .woocommerce-form-login .verify-block .number,
+.woocommerce .lost_reset_password .verify-block .user-email,
+.woocommerce .lost_reset_password .verify-block .number {
+  color: #4e8b5f;
+}
+.login-form__form .verify-block.show,
+.login-form .woocommerce-form-login .verify-block.show,
+.login-form .lost_reset_password .verify-block.show,
+.woocommerce__form .verify-block.show,
+.woocommerce .woocommerce-form-login .verify-block.show,
+.woocommerce .lost_reset_password .verify-block.show {
+  display: block;
+}
+.login-form__form .verify-block .number-code,
+.login-form .woocommerce-form-login .verify-block .number-code,
+.login-form .lost_reset_password .verify-block .number-code,
+.woocommerce__form .verify-block .number-code,
+.woocommerce .woocommerce-form-login .verify-block .number-code,
+.woocommerce .lost_reset_password .verify-block .number-code {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+html[lang=he-IL] .login-form__form .verify-block .number-code,
+html[lang=he-IL] .login-form .woocommerce-form-login .verify-block .number-code,
+html[lang=he-IL] .login-form .lost_reset_password .verify-block .number-code,
+html[lang=he-IL] .woocommerce__form .verify-block .number-code,
+html[lang=he-IL] .woocommerce .woocommerce-form-login .verify-block .number-code,
+html[lang=he-IL] .woocommerce .lost_reset_password .verify-block .number-code {
+  flex-direction: row-reverse;
+}
+@media (max-width: 768px) {
+  .login-form__form .verify-block .number-code,
+  .login-form .woocommerce-form-login .verify-block .number-code,
+  .login-form .lost_reset_password .verify-block .number-code,
+  .woocommerce__form .verify-block .number-code,
+  .woocommerce .woocommerce-form-login .verify-block .number-code,
+  .woocommerce .lost_reset_password .verify-block .number-code {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+}
+.login-form__form .verify-block p,
+.login-form .woocommerce-form-login .verify-block p,
+.login-form .lost_reset_password .verify-block p,
+.woocommerce__form .verify-block p,
+.woocommerce .woocommerce-form-login .verify-block p,
+.woocommerce .lost_reset_password .verify-block p {
+  text-align: center;
+  margin: 25px 0 30px;
+}
+.login-form__form .verify-block p.resend,
+.login-form .woocommerce-form-login .verify-block p.resend,
+.login-form .lost_reset_password .verify-block p.resend,
+.woocommerce__form .verify-block p.resend,
+.woocommerce .woocommerce-form-login .verify-block p.resend,
+.woocommerce .lost_reset_password .verify-block p.resend {
+  font-size: 20px;
+  opacity: 0.7;
+  margin: 15px 0;
+}
+.login-form__form .verify-block p.resend a:hover,
+.login-form .woocommerce-form-login .verify-block p.resend a:hover,
+.login-form .lost_reset_password .verify-block p.resend a:hover,
+.woocommerce__form .verify-block p.resend a:hover,
+.woocommerce .woocommerce-form-login .verify-block p.resend a:hover,
+.woocommerce .lost_reset_password .verify-block p.resend a:hover {
+  text-decoration: none;
+}
+.login-form__form .verify-block p.resend.email,
+.login-form .woocommerce-form-login .verify-block p.resend.email,
+.login-form .lost_reset_password .verify-block p.resend.email,
+.woocommerce__form .verify-block p.resend.email,
+.woocommerce .woocommerce-form-login .verify-block p.resend.email,
+.woocommerce .lost_reset_password .verify-block p.resend.email {
+  margin-top: 25px;
+}
+.login-form__form .verify-block p.resend span,
+.login-form .woocommerce-form-login .verify-block p.resend span,
+.login-form .lost_reset_password .verify-block p.resend span,
+.woocommerce__form .verify-block p.resend span,
+.woocommerce .woocommerce-form-login .verify-block p.resend span,
+.woocommerce .lost_reset_password .verify-block p.resend span {
+  display: block;
+}
+.login-form__form .verify-block p.resend span.label,
+.login-form .woocommerce-form-login .verify-block p.resend span.label,
+.login-form .lost_reset_password .verify-block p.resend span.label,
+.woocommerce__form .verify-block p.resend span.label,
+.woocommerce .woocommerce-form-login .verify-block p.resend span.label,
+.woocommerce .lost_reset_password .verify-block p.resend span.label {
+  font-size: 13px;
+}
+@media (max-width: 768px) {
+  .login-form__form .verify-block p.resend,
+  .login-form .woocommerce-form-login .verify-block p.resend,
+  .login-form .lost_reset_password .verify-block p.resend,
+  .woocommerce__form .verify-block p.resend,
+  .woocommerce .woocommerce-form-login .verify-block p.resend,
+  .woocommerce .lost_reset_password .verify-block p.resend {
+    font-size: 14px;
+    margin: 11px 0 25px;
+  }
+}
+.login-form__form .verify-block p.resend-bottom,
+.login-form .woocommerce-form-login .verify-block p.resend-bottom,
+.login-form .lost_reset_password .verify-block p.resend-bottom,
+.woocommerce__form .verify-block p.resend-bottom,
+.woocommerce .woocommerce-form-login .verify-block p.resend-bottom,
+.woocommerce .lost_reset_password .verify-block p.resend-bottom {
+  font-size: 17px;
+  opacity: 0.7;
+  margin: 15px 0 30px;
+}
+@media (max-width: 768px) {
+  .login-form__form .verify-block p.resend-bottom,
+  .login-form .woocommerce-form-login .verify-block p.resend-bottom,
+  .login-form .lost_reset_password .verify-block p.resend-bottom,
+  .woocommerce__form .verify-block p.resend-bottom,
+  .woocommerce .woocommerce-form-login .verify-block p.resend-bottom,
+  .woocommerce .lost_reset_password .verify-block p.resend-bottom {
+    font-size: 14px;
+    margin: 11px 0 25px;
+  }
+}
+.login-form__form .verify-block input,
+.login-form .woocommerce-form-login .verify-block input,
+.login-form .lost_reset_password .verify-block input,
+.woocommerce__form .verify-block input,
+.woocommerce .woocommerce-form-login .verify-block input,
+.woocommerce .lost_reset_password .verify-block input {
+  width: 60px;
+  height: 60px;
+  padding: 10px;
+  text-align: center;
+  font-weight: 600;
+}
+@media (max-width: 768px) {
+  .login-form__form .verify-block input,
+  .login-form .woocommerce-form-login .verify-block input,
+  .login-form .lost_reset_password .verify-block input,
+  .woocommerce__form .verify-block input,
+  .woocommerce .woocommerce-form-login .verify-block input,
+  .woocommerce .lost_reset_password .verify-block input {
+    width: 43px;
+    height: 43px;
+  }
+}
+.login-form__form .verify-block input::-webkit-outer-spin-button, .login-form__form .verify-block input::-webkit-inner-spin-button,
+.login-form .woocommerce-form-login .verify-block input::-webkit-outer-spin-button,
+.login-form .woocommerce-form-login .verify-block input::-webkit-inner-spin-button,
+.login-form .lost_reset_password .verify-block input::-webkit-outer-spin-button,
+.login-form .lost_reset_password .verify-block input::-webkit-inner-spin-button,
+.woocommerce__form .verify-block input::-webkit-outer-spin-button,
+.woocommerce__form .verify-block input::-webkit-inner-spin-button,
+.woocommerce .woocommerce-form-login .verify-block input::-webkit-outer-spin-button,
+.woocommerce .woocommerce-form-login .verify-block input::-webkit-inner-spin-button,
+.woocommerce .lost_reset_password .verify-block input::-webkit-outer-spin-button,
+.woocommerce .lost_reset_password .verify-block input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+}
+.login-form__form .verify-block input[type=number],
+.login-form .woocommerce-form-login .verify-block input[type=number],
+.login-form .lost_reset_password .verify-block input[type=number],
+.woocommerce__form .verify-block input[type=number],
+.woocommerce .woocommerce-form-login .verify-block input[type=number],
+.woocommerce .lost_reset_password .verify-block input[type=number] {
+  -moz-appearance: textfield;
+}
+.login-form__form .verify-block input:focus,
+.login-form .woocommerce-form-login .verify-block input:focus,
+.login-form .lost_reset_password .verify-block input:focus,
+.woocommerce__form .verify-block input:focus,
+.woocommerce .woocommerce-form-login .verify-block input:focus,
+.woocommerce .lost_reset_password .verify-block input:focus {
+  box-shadow: 0 4px 7px 2px rgba(0, 0, 0, 0.2);
+}
+.login-form__form .verify-block .hide,
+.login-form .woocommerce-form-login .verify-block .hide,
+.login-form .lost_reset_password .verify-block .hide,
+.woocommerce__form .verify-block .hide,
+.woocommerce .woocommerce-form-login .verify-block .hide,
+.woocommerce .lost_reset_password .verify-block .hide {
+  display: none;
+}
+.login-form .woocommerce-form-login p,
+.woocommerce .woocommerce-form-login p {
+  margin: 25px 0 20px;
+}
+.login-form .woocommerce-form-login__submit,
+.woocommerce .woocommerce-form-login__submit {
+  min-width: 200px;
+  margin-top: 20px;
+}
+.login-form .woocommerce-form-login__rememberme,
+.woocommerce .woocommerce-form-login__rememberme {
+  display: block;
+}
+.login-form .woocommerce-form-login__rememberme .woocommerce-form__input-checkbox,
+.woocommerce .woocommerce-form-login__rememberme .woocommerce-form__input-checkbox {
+  width: auto;
+}/*# sourceMappingURL=login.css.map */

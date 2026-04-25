@@ -1,0 +1,640 @@
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section {
+  height: 600px;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 70px;
+  background: url("../images/hero-bg-desktop.jpg") no-repeat;
+  background-size: cover;
+  background-position: 50%;
+}
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section .wrapper-text {
+  max-width: 410px;
+}
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section .wrapper-text .title {
+  font-size: 40px;
+  font-weight: 600;
+  color: #050446;
+  line-height: 1.25;
+}
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section .wrapper-text .title p {
+  margin-bottom: 0;
+}
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section .wrapper-text .title .line-1 {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 35px;
+  line-height: 1;
+  letter-spacing: 0.29em;
+  text-transform: uppercase;
+  color: #293543;
+  text-shadow: 0px 0px 2px rgba(0, 0, 0, 0.5);
+}
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section .wrapper-text .title .line-2 {
+  font-family: "Sofia Sans Condensed";
+  font-style: normal;
+  font-weight: 900;
+  font-size: 100px;
+  line-height: 1;
+  text-transform: uppercase;
+  color: #0047de;
+  text-shadow: 0px 0px 2px rgba(0, 0, 0, 0.5);
+}
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section .wrapper-text .content p {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.5;
+  color: #000000;
+  margin-top: 10px;
+}
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section .wrapper-text .legal-info {
+  margin-top: 35px;
+  max-width: 310px;
+}
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section .wrapper-text .legal-info p {
+  font-size: 15px;
+  margin-bottom: 0;
+  color: #303030;
+}
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section .wrapper-text .button-join {
+  text-align: center;
+  color: #fff;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  text-transform: capitalize;
+  display: inline-block;
+  border-radius: 200px;
+  background: #0047de;
+  padding: 10px 30px;
+  cursor: pointer;
+  transition: 0.5s;
+  position: relative;
+  margin-top: 15px;
+}
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section .wrapper-text .button-join:hover {
+  background: #050446;
+}
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section .wrapper-text .button-join.loading {
+  opacity: 0.6;
+  pointer-events: none;
+}
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section .wrapper-text .button-join.loading:after {
+  content: "";
+  width: 40px;
+  height: 40px;
+  border: 3px solid #fff;
+  border-bottom-color: transparent;
+  border-radius: 50%;
+  display: inline-block;
+  box-sizing: border-box;
+  animation: rotation-loading 1s linear infinite;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) rotate(0deg);
+}
+@media only screen and (max-width: 950px) {
+  .woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section {
+    height: auto;
+    background: url("../images/hero-bg-mobile.jpg") no-repeat;
+    background-size: 100% auto;
+    background-position: top;
+    background-color: #e3e3e3;
+    padding: 35px;
+    padding-top: 215px;
+    max-width: 400px;
+    margin: auto;
+  }
+  .woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section .wrapper-text {
+    text-align: center;
+  }
+  .woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section .wrapper-text .title {
+    text-align: center;
+  }
+  .woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section .wrapper-text .title .line-1 {
+    font-size: 18px;
+  }
+  .woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section .wrapper-text .title .line-2 {
+    font-size: 52px;
+  }
+  .woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section .wrapper-text .content {
+    text-align: center;
+  }
+  .woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section .wrapper-text .content p {
+    font-size: 17px;
+  }
+  .woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section .wrapper-text .legal-info p {
+    font-size: 12px;
+  }
+}
+
+@keyframes rotation-loading {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-widget-loyalty-page input {
+  padding: 0;
+  min-width: 30px;
+}
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-widget-loyalty-page .yotpo-widget-month-and-day-picker-container {
+  align-items: center;
+}
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-widget-loyalty-page .yotpo-widget-campaign-widget .yotpo-container-action-tile .yotpo-flex-row {
+  align-items: center;
+}
+
+@media only screen and (max-width: 950px) {
+  .yotpo-widget-my-rewards-widget .yotpo-is-mobile .yotpo-action-buttons-tile {
+    gap: 8px;
+  }
+}
+.yotpo-widget-campaign-widget .yotpo-message-tile.yotpo-is-mobile {
+  top: 40px !important;
+}
+
+.yotpo-widget-referral-widget .yotpo-center-container.yotpo-is-mobile {
+  padding: 0 !important;
+}
+
+.yotpo-minimum-message {
+  font-size: 14px;
+  text-align: center;
+  padding: 5px 15px;
+  border: 1px solid rgba(0, 19, 67, 0.08);
+  border-radius: 20px;
+  margin-top: -10px;
+  margin-bottom: 15px;
+  color: #808091;
+  display: block;
+}
+@media only screen and (max-width: 950px) {
+  .yotpo-minimum-message {
+    font-size: 13px;
+    margin-top: -5px;
+  }
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("../fonts/DMSans-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "DM Sans";
+  src: url("../fonts/DMSans-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Kepler Std";
+  src: url("../fonts/Kepler-Std-Light-Italic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Sofia Sans Extra Condensed";
+  src: url("../fonts/SofiaSansExtraCondensed-BlackItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+}
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .particle-redeem-points {
+  padding: 10px 45px;
+  background: #060c2c;
+}
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .particle-redeem-points .parts {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .particle-redeem-points .part-title {
+  font-family: "Sofia Sans Extra Condensed";
+  font-style: italic;
+  font-weight: 900;
+  font-size: 80px;
+  line-height: 1;
+  color: #fff;
+  text-transform: uppercase;
+  flex: 0 0 auto;
+  max-width: 270px;
+}
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .particle-redeem-points .part-images {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .particle-redeem-points .part-images .images {
+  display: flex;
+  gap: 6px;
+  min-width: 0;
+}
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .particle-redeem-points .part-images .images img {
+  flex: 1 1 0;
+  min-width: 0;
+  width: 100%;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .particle-redeem-points .part-text {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 300;
+  font-size: 20px;
+  line-height: 1.33;
+  color: #fff;
+  flex: 0 0 auto;
+  max-width: 300px;
+}
+@media only screen and (max-width: 1650px) {
+  .woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .particle-redeem-points .part-title {
+    font-size: 65px;
+    max-width: 225px;
+  }
+}
+@media only screen and (max-width: 1360px) {
+  .woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .particle-redeem-points .part-title {
+    font-size: 50px;
+    max-width: 175px;
+  }
+  .woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .particle-redeem-points .part-text {
+    font-size: 18px;
+    max-width: 270px;
+  }
+}
+@media only screen and (max-width: 950px) {
+  .woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .particle-redeem-points {
+    padding: 30px 15px;
+  }
+  .woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .particle-redeem-points .parts {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .particle-redeem-points .part-title {
+    max-width: 100%;
+  }
+  .woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .particle-redeem-points .part-text {
+    text-align: center;
+  }
+}
+
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section-v2 {
+  padding: 90px 90px;
+  background: #060c2c;
+  position: relative;
+}
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section-v2 .parts {
+  width: 100%;
+  max-width: 810px;
+  display: flex;
+  align-items: center;
+  gap: 100px;
+  margin: auto;
+}
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section-v2 .parts .part {
+  flex: 1;
+}
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section-v2 .part-logo img {
+  max-width: 100%;
+}
+.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section-v2 .part-text {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 1.33;
+  color: #ffffff;
+}
+@media only screen and (max-width: 950px) {
+  .woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section-v2 {
+    padding: 30px 15px;
+  }
+  .woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section-v2 .parts {
+    flex-direction: column;
+    gap: 32px;
+  }
+  .woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section-v2 .part-logo img {
+    height: 55px;
+  }
+  .woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-content .yotpo-hero-section-v2 .part-text {
+    text-align: center;
+  }
+}
+
+@media only screen and (max-width: 950px) {
+  .pfm-rewards-view.woocommerce-account.logged-in .woocommerce {
+    max-width: 100%;
+    margin: 0;
+  }
+  .pfm-rewards-view.woocommerce-account.logged-in .woocommerce .woocommerce-MyAccount-navigation {
+    margin-right: 20px;
+    margin-left: 20px;
+  }
+}
+.section-redeem-and-save {
+  padding: 50px 20px;
+  background: #0b1724;
+  position: relative;
+}
+.section-redeem-and-save .decor {
+  position: absolute;
+}
+.section-redeem-and-save .decor img {
+  max-width: 100%;
+}
+.section-redeem-and-save .decor.decor-left {
+  left: 8%;
+  top: 50%;
+  transform: translateY(-13%);
+  width: 7%;
+}
+.section-redeem-and-save .decor.decor-right {
+  right: 8%;
+  top: 50%;
+  transform: translateY(-25%);
+  width: 7%;
+}
+.section-redeem-and-save .line {
+  white-space: nowrap;
+}
+.section-redeem-and-save .parts {
+  width: 100%;
+  max-width: 810px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin: auto;
+  position: relative;
+  z-index: 1;
+}
+.section-redeem-and-save .parts .part {
+  flex: 1;
+}
+.section-redeem-and-save .part-text-large {
+  font-family: "Kepler Std";
+  font-style: italic;
+  font-weight: 300;
+  font-size: 40px;
+  line-height: 1.15;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+.section-redeem-and-save .part-text-large span {
+  color: #01cb6a;
+}
+.section-redeem-and-save .part-image img {
+  max-width: 100%;
+}
+.section-redeem-and-save .part-text-regular {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 1.33;
+  color: #ffffff;
+}
+@media only screen and (max-width: 950px) {
+  .section-redeem-and-save {
+    padding: 32px 20px;
+  }
+  .section-redeem-and-save .parts {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .section-redeem-and-save .part-image img {
+    max-height: 150px;
+  }
+  .section-redeem-and-save .decor.decor-left {
+    left: 6%;
+    top: 40%;
+    transform: translateY(-13%);
+    width: 15%;
+  }
+  .section-redeem-and-save .decor.decor-right {
+    right: 6%;
+    top: 36%;
+    transform: translateY(-25%);
+    width: 15%;
+  }
+}
+
+section.particle-legend {
+  padding: 60px 0;
+  background: #0b1724;
+}
+section.particle-legend .section-inner {
+  padding: 0 20px;
+  width: 100%;
+  max-width: 920px;
+  margin: auto;
+}
+section.particle-legend .part-top .parts {
+  display: flex;
+  justify-content: space-between;
+}
+section.particle-legend .part-text-large {
+  font-family: "Kepler Std";
+  font-style: italic;
+  font-weight: 300;
+  font-size: 40px;
+  line-height: 1.15;
+  text-transform: uppercase;
+  color: #01cb6a;
+  max-width: 310px;
+}
+section.particle-legend .part-text-regular {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 1.33;
+  color: #ffffff;
+  max-width: 300px;
+}
+section.particle-legend .part-text-regular span {
+  color: #01cb6a;
+}
+section.particle-legend .part-text-regular strong {
+  font-weight: 700;
+}
+section.particle-legend .part-slider {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 64px;
+}
+section.particle-legend .part-slider .text-large {
+  font-family: "Kepler Std";
+  font-style: italic;
+  font-weight: 300;
+  font-size: 28px;
+  line-height: 1.15;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+section.particle-legend .part-slider .text-green {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 1.25;
+  color: #01cb6a;
+}
+section.particle-legend .part-slider .text-regular {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 1.25;
+  color: #d9d9d9;
+}
+section.particle-legend .part-slider .decor {
+  flex-shrink: 0;
+}
+section.particle-legend .part-slider .decor img {
+  max-width: 100%;
+}
+section.particle-legend .part-slider .decor img.success {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-50%) scale(0.5);
+  z-index: 2;
+  display: block;
+  opacity: 0;
+  transform-origin: top left;
+  will-change: transform, opacity;
+}
+section.particle-legend .part-slider .decor img.success.animate {
+  animation: legendSuccessPop 900ms ease-out forwards;
+}
+section.particle-legend .part-slider .slider {
+  flex: 1;
+}
+section.particle-legend .part-slider .slider .row {
+  display: flex;
+  justify-content: space-between;
+  margin: 16px 0;
+}
+section.particle-legend .part-slider .slider .thumb {
+  width: 100%;
+  height: 20px;
+  position: relative;
+}
+section.particle-legend .part-slider .slider .thumb .thumb-bg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: #d9d9d9;
+  border-radius: 200px;
+  z-index: 1;
+}
+section.particle-legend .part-slider .slider .thumb .thumb-active {
+  position: absolute;
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg, #0b1724 0%, #01cb6a 100%);
+  border-radius: 200px;
+  z-index: 2;
+}
+section.particle-legend .part-slider .slider .thumb .circle {
+  height: 50px;
+  width: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1;
+  color: #0e2034;
+  background: #01cb6a;
+  border-radius: 100%;
+  top: 50%;
+  left: 0%;
+  transform: translate(-50%, -50%);
+  z-index: 3;
+}
+section.particle-legend .confetti-piece {
+  position: absolute;
+  width: 6px;
+  height: 10px;
+  opacity: 0;
+  pointer-events: none;
+  border-radius: 1px;
+  animation: legendConfetti 1200ms ease-out forwards;
+}
+@media only screen and (max-width: 950px) {
+  section.particle-legend {
+    padding: 32px 0;
+  }
+  section.particle-legend .part-top .parts {
+    flex-direction: column;
+    gap: 32px;
+    align-items: center;
+    text-align: center;
+  }
+  section.particle-legend .part-slider .decor {
+    position: relative;
+    width: 40px;
+    bottom: 19px;
+    right: -10px;
+  }
+  section.particle-legend .part-slider .slider {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  section.particle-legend .part-slider .slider .row {
+    flex-direction: column-reverse;
+    align-items: flex-end;
+    gap: 4px;
+  }
+  section.particle-legend .part-slider .slider .row:last-child {
+    align-items: flex-start;
+  }
+}
+
+@keyframes legendSuccessPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.5) rotate(0deg) translateX(-50%) translateY(-50%);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.5) rotate(8deg) translateX(-50%) translateY(-50%);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg) translateX(-50%) translateY(-50%);
+  }
+}
+@keyframes legendConfetti {
+  0% {
+    transform: translate(0, -10px) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--dx, 0), var(--dy, -140px)) rotate(360deg);
+    opacity: 0;
+  }
+}
+.yotpo-special-offer-section {
+  width: 100%;
+}
+.yotpo-special-offer-section a {
+  display: block;
+  width: 100%;
+}
+.yotpo-special-offer-section a img {
+  width: 100%;
+  height: auto;
+}/*# sourceMappingURL=style.css.map */

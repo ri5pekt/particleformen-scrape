@@ -1,0 +1,232 @@
+.support {
+  position: relative;
+  z-index: 99;
+  background: #fff;
+}
+.support .molecule1,
+.support .molecule2 {
+  position: absolute;
+  z-index: -1;
+}
+.support .molecule1 {
+  left: 86px;
+  top: 55px;
+}
+@media (max-width: 992px) {
+  .support .molecule1 {
+    width: 267px;
+    top: -59px;
+    right: -92px;
+    left: auto;
+  }
+  .rtl .support .molecule1 {
+    left: -92px;
+    right: auto;
+  }
+}
+.support .molecule2 {
+  right: -182px;
+  bottom: -82px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  height: auto;
+}
+@media (max-width: 768px) {
+  .support .molecule2 {
+    right: auto;
+    bottom: 45px;
+    left: -33px;
+  }
+}
+.support--main {
+  padding: 120px 0 200px;
+}
+@media (max-width: 992px) {
+  .support--main {
+    padding: 160px 16px 100px;
+  }
+}
+.support h2,
+.support h1 {
+  text-align: center;
+  margin-bottom: 45px;
+}
+@media (max-width: 576px) {
+  .support h2,
+  .support h1 {
+    max-width: 236px;
+    text-align: left;
+  }
+  .rtl .support h2,
+  .rtl .support h1 {
+    text-align: right;
+  }
+}
+.support__wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+}
+.support__box {
+  position: relative;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid rgba(0, 19, 67, 0.08);
+  border-radius: 42px;
+  min-height: 304px;
+  width: 465px;
+  max-width: 465px;
+  text-align: center;
+  padding: 39px 5px 45px;
+}
+@media (max-width: 992px) {
+  .support__box {
+    padding: 30px 22px 32px;
+    width: 350px;
+    min-height: 252px;
+  }
+}
+.support__box h2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 21px;
+  font-weight: 800;
+  font-size: 24px;
+  line-height: 113.7%;
+  letter-spacing: 0.02em;
+  text-transform: capitalize;
+}
+html[lang=de-DE] .support__box h2 {
+  text-transform: none;
+}
+@media (max-width: 992px) {
+  .support__box h2 {
+    font-size: 20px;
+  }
+}
+.support__box p {
+  max-width: 307px;
+  margin-left: auto;
+  margin-right: auto;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 150%;
+  color: #050446;
+}
+html[lang=ja] .support__box p {
+  text-align: left;
+}
+@media (max-width: 992px) {
+  .support__box p {
+    font-size: 15px;
+  }
+}
+@media (max-width: 992px) {
+  .support__box img {
+    width: 40px;
+  }
+}
+.support .links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 45px;
+}
+.support .links .link {
+  background-color: #0038b1;
+  border-radius: 7px;
+  color: #fff;
+  padding: 15px 40px;
+  font-size: 22px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.support .links .link img {
+  max-height: 22px;
+}
+.support .links .link {
+  transition: 0.5s;
+}
+.support .links .link:hover {
+  background-color: #2a57b6;
+}
+
+.support__box--type1::before {
+  content: "";
+  width: 220px;
+  height: 220px;
+  position: absolute;
+  border-radius: 50%;
+  background: #274a99;
+  opacity: 0.1;
+  right: -59.81px;
+  top: -46.48px;
+}
+@media (max-width: 992px) {
+  .support__box--type1::before {
+    width: 166px;
+    height: 166px;
+    right: -37.81px;
+    top: -30.48px;
+  }
+}
+
+.anchor-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  margin-bottom: 65px;
+}
+.anchor-links .sep {
+  width: 2px;
+  height: 13px;
+  background: #cad0df;
+  flex-shrink: 0;
+}
+.anchor-links .sep:last-child {
+  display: none;
+}
+.anchor-links .link {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0038B1;
+  transition: 0.25s;
+  text-align: center;
+}
+.anchor-links .link:hover {
+  color: #050446;
+}
+@media (max-width: 992px) {
+  .anchor-links {
+    gap: 20px;
+  }
+  .anchor-links .link {
+    font-size: 14px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  iframe.tracking-page {
+    margin-bottom: -250px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  iframe.tracking-page {
+    margin-bottom: -250px;
+  }
+}
+html {
+  scroll-padding-top: 70px;
+}
+@media (max-width: 992px) {
+  html {
+    scroll-padding-top: 100px;
+  }
+}/*# sourceMappingURL=support.css.map */

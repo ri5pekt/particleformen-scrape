@@ -1,0 +1,152 @@
+.ingredients-premium-block {
+  margin: 50px 0;
+}
+.ingredients-premium-block .block {
+  border-bottom: 1px solid #e1e1e9;
+}
+.ingredients-premium-block .block .title {
+  margin: 30px 0;
+  display: flex;
+  justify-content: space-between;
+  height: 100%;
+  cursor: pointer;
+  position: relative;
+  width: 100%;
+}
+.ingredients-premium-block .block .title.active {
+  color: #0038B1;
+}
+.ingredients-premium-block .block .title .block-title {
+  font-size: 24px;
+  font-weight: 700;
+}
+.ingredients-premium-block .block .title .plus {
+  width: 32px;
+  height: 32px;
+}
+.ingredients-premium-block .block .title .plus {
+  transition: all 0.3s ease;
+  position: absolute;
+  right: 0;
+}
+.ingredients-premium-block .block .title .plus.active {
+  transform: rotate(-45deg);
+  filter: grayscale(100%);
+}
+.ingredients-premium-block .block .title .close {
+  display: none;
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out, display 0.5s ease-in-out;
+}
+.ingredients-premium-block .block .title .close:active {
+  opacity: 1;
+  display: block;
+  position: absolute;
+  right: 0;
+}
+.ingredients-premium-block .block .list {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+  will-change: max-height;
+}
+.ingredients-premium-block .block .list p,
+.ingredients-premium-block .block .list td {
+  font-size: 16px;
+}
+.ingredients-premium-block .inner {
+  display: flex;
+  gap: 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+.ingredients-premium-block .inner .content-blocks {
+  flex: 1;
+}
+.ingredients-premium-block .inner .content-blocks .first-block .list .ingredients-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding-bottom: 20px;
+}
+.ingredients-premium-block .inner .content-blocks .first-block .list .ingredients-list .ingredient {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.ingredients-premium-block .inner .content-blocks .second-block .list table {
+  width: 100%;
+  border: 1px solid #e1e1e9;
+}
+.ingredients-premium-block .inner .content-blocks .second-block .list table thead th {
+  font-weight: 700;
+  border-bottom: 1px solid #e1e1e9;
+  padding: 15px;
+  text-align: left;
+}
+.ingredients-premium-block .inner .content-blocks .second-block .list table thead th:nth-child(2) {
+  background: #f5f5f5;
+}
+.ingredients-premium-block .inner .content-blocks .second-block .list table tbody tr td {
+  border-bottom: 1px dashed #e1e1e9;
+  padding: 15px;
+  font-weight: 500;
+}
+.ingredients-premium-block .inner .content-blocks .second-block .list table tbody tr td .item-string {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.ingredients-premium-block .inner .content-blocks .second-block .list table tbody tr td:nth-child(2) {
+  background: #f5f5f5;
+}
+.ingredients-premium-block .inner .content-blocks .second-block .list table tbody tr:last-of-type td {
+  border-bottom: none;
+}
+.ingredients-premium-block .inner .content-blocks .third-block .list .faq-wrapper {
+  margin-bottom: 20px;
+}
+.ingredients-premium-block .inner .content-blocks .third-block .list .faq-wrapper .faq-question {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.ingredients-premium-block .inner .content-blocks .third-block .list .faq-wrapper .faq-answer {
+  margin-bottom: 20px;
+}
+.ingredients-premium-block .inner .content-blocks .forth-block .list .forth-subtitle p {
+  padding-bottom: 20px;
+}
+.ingredients-premium-block .inner .image-block {
+  flex: 1;
+}
+@media (max-width: 1310px) {
+  .ingredients-premium-block .inner {
+    padding: 0 20px;
+  }
+}
+@media (max-width: 992px) {
+  .ingredients-premium-block .inner {
+    flex-direction: column-reverse;
+    padding: 0 15px;
+  }
+}
+@media (max-width: 625px) {
+  .ingredients-premium-block .block .title .block-title {
+    font-size: 16px;
+  }
+  .ingredients-premium-block .block .list span,
+  .ingredients-premium-block .block .list p,
+  .ingredients-premium-block .block .list td {
+    font-size: 14px;
+  }
+  .ingredients-premium-block .inner .content-blocks .second-block .list table tbody tr td {
+    padding: 9px 3px;
+  }
+  .ingredients-premium-block .inner .content-blocks .second-block .list table thead th {
+    padding: 9px 3px;
+  }
+  .ingredients-premium-block .inner .content-blocks .third-block .list .faq-wrapper .faq-question {
+    font-size: 16px;
+  }
+}/*# sourceMappingURL=ingredients-premium.css.map */

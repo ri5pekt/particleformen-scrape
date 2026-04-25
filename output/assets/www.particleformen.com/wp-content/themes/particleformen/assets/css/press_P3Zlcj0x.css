@@ -1,0 +1,233 @@
+.press {
+  margin-top: 124px;
+  margin-bottom: 150px;
+  position: relative;
+  overflow: hidden;
+}
+@media (max-width: 992px) {
+  .press {
+    margin: 0;
+  }
+}
+.press__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 79px;
+}
+@media (max-width: 1600px) {
+  .press__wrapper {
+    flex-direction: column;
+  }
+}
+@media (max-width: 992px) {
+  .press__wrapper {
+    display: none;
+  }
+}
+.press__desc {
+  max-width: 527px;
+}
+.press__desc h2 {
+  font-size: 110px;
+  line-height: 117.2%;
+  margin-bottom: 34px;
+}
+@media (max-width: 1440px) {
+  .press__desc h2 {
+    font-size: 75px;
+  }
+}
+.press__desc p {
+  font-family: poppins-p, sans-serif;
+  font-weight: 400;
+  line-height: 133.7%;
+  text-transform: capitalize;
+  color: #000;
+}
+.press__content {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 24px 26px;
+  max-width: 940px;
+}
+
+.press__item {
+  font-family: poppins-p, sans-serif;
+  font-weight: 400;
+  width: 384px;
+  max-width: 384px;
+  min-height: 369px;
+  background-color: #F3F3F3;
+  border-radius: 8px;
+  text-align: center;
+  text-transform: capitalize;
+  color: #30312C;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+html[lang=de-DE] .press__item, html[lang=prt-BR] .press__item {
+  text-transform: none;
+}
+.rtl .press__item {
+  font-family: "open sans", sans-serif;
+}
+@media (max-width: 576px) {
+  .press__item {
+    background-color: transparent;
+    color: inherit;
+  }
+}
+.press__item img {
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 23px;
+}
+@media (max-width: 576px) {
+  .press__item img {
+    max-width: 63%;
+  }
+}
+.press__item p {
+  max-width: 268px;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 23px;
+  line-height: 131.7%;
+}
+html[lang=ja] .press__item p {
+  text-align: left;
+}
+.press__item--blue {
+  background-color: #222A58;
+  color: #fff;
+}
+.press__item--green {
+  background-color: #A0CAAB;
+  color: #30312C;
+}
+.press__item--big {
+  width: 522.67px;
+  max-width: 522.67px;
+  min-height: 502.25px;
+}
+.press__item--big p {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 131.7%;
+  max-width: 362px;
+}
+.press__item:nth-child(1) {
+  margin-top: 115px;
+}
+.press__item:nth-child(2) {
+  margin-bottom: 115px;
+}
+.press__item:nth-child(4) {
+  margin-top: -115px;
+  max-height: 369px;
+}
+
+.molecule-1, .molecule-2, .molecule-3 {
+  position: absolute;
+}
+
+.molecule-1 {
+  left: 62px;
+  top: 54px;
+  mix-blend-mode: multiply;
+}
+@media (max-width: 992px) {
+  .molecule-1 {
+    width: 104px;
+    height: 108px;
+    top: 0;
+    left: auto;
+    right: -52px;
+    z-index: 4;
+    filter: blur(1.5px);
+  }
+}
+
+.molecule-2 {
+  right: 0;
+  bottom: 0;
+  mix-blend-mode: multiply;
+}
+@media (max-width: 1600px) {
+  .molecule-2 {
+    right: -168px;
+  }
+}
+@media (max-width: 576px) {
+  .molecule-2 {
+    display: none;
+  }
+}
+
+.slider-press-mobile {
+  height: 475px;
+  position: relative;
+  display: none;
+}
+@media (max-width: 992px) {
+  .slider-press-mobile {
+    display: block;
+  }
+}
+.slider-press-mobile h2 {
+  font-size: 20px;
+  text-align: center;
+  margin-bottom: 14px;
+}
+@media (max-width: 576px) {
+  .slider-press-mobile h2 {
+    display: none;
+  }
+}
+.slider-press-mobile h2 span {
+  display: inline-block;
+}
+.slider-press-mobile .press__item--blue h2 {
+  color: #fff;
+}
+.slider-press-mobile .press__item {
+  border-radius: 0 !important;
+  width: 100% !important;
+  min-width: 100% !important;
+  height: 100% !important;
+  min-height: 100% !important;
+  margin: 0 !important;
+}
+.slider-press-mobile .press-mobile-next, .slider-press-mobile .press-mobile-prev {
+  background: url(../images/arrow-accent.svg) no-repeat;
+  background-size: contain;
+  background-position: center;
+  width: 24px;
+  height: 24px;
+  top: 50%;
+}
+.rtl .slider-press-mobile .press-mobile-next, .rtl .slider-press-mobile .press-mobile-prev {
+  transform: rotate(180deg);
+}
+.slider-press-mobile .press-mobile-prev {
+  transform: rotate(180deg);
+}
+.rtl .slider-press-mobile .press-mobile-prev {
+  transform: rotate(0deg);
+}
+.slider-press-mobile .swiper-pagination {
+  bottom: 49px;
+}
+.slider-press-mobile .swiper-pagination-bullet {
+  background-color: #fff;
+  border: none;
+  width: 12px;
+  height: 12px;
+  filter: drop-shadow(0px 1px 2px black);
+}
+.slider-press-mobile .swiper-pagination-bullet-active {
+  background-color: #222A58;
+}/*# sourceMappingURL=press.css.map */

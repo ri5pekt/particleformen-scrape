@@ -1,0 +1,153 @@
+.about-awkward {
+  padding: 282px 0 290px;
+  position: relative;
+}
+@media (max-width: 768px) {
+  .about-awkward {
+    padding: 135px 0 224px;
+  }
+}
+.about-awkward__wrapper {
+  background: #FFFFFF;
+  box-shadow: 0 84px 110px -79px rgba(39, 74, 153, 0.44);
+  border-top-left-radius: 53px;
+  border-bottom-left-radius: 53px;
+  display: flex;
+  gap: 69px;
+  padding: 73px 30px 87px 103px;
+  margin-left: 184px;
+}
+@media (max-width: 1600px) {
+  .about-awkward__wrapper {
+    margin-left: 20px;
+  }
+}
+@media (max-width: 1440px) {
+  .about-awkward__wrapper {
+    box-shadow: none;
+    padding: 0 40px;
+  }
+}
+@media (max-width: 992px) {
+  .about-awkward__wrapper {
+    flex-direction: column;
+  }
+}
+@media (max-width: 768px) {
+  .about-awkward__wrapper {
+    gap: 46px;
+    padding: 20px 0 0 0;
+    margin-left: 0;
+  }
+}
+@media (max-width: 768px) {
+  .about-awkward__left {
+    padding: 0 20px;
+  }
+}
+.about-awkward__left h2 {
+  margin-bottom: 39px;
+}
+.about-awkward__left p {
+  max-width: 590px;
+  font-size: 18px;
+}
+@media (max-width: 1440px) {
+  .about-awkward__left p {
+    font-size: 16px;
+  }
+}
+@media (max-width: 992px) {
+  .about-awkward__left p {
+    max-width: 100%;
+  }
+}
+.about-awkward__left p:not(:last-child) {
+  margin-bottom: 31px;
+}
+.about-awkward__right {
+  position: relative;
+}
+@media (max-width: 1440px) {
+  .about-awkward__right {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+@media (max-width: 481px) {
+  .about-awkward__right {
+    width: 100%;
+  }
+}
+.about-awkward__right img {
+  border-radius: 8px;
+}
+.about-awkward__right img.awkward-big {
+  width: 601px;
+  height: 516px;
+  margin-top: -206px;
+  margin-left: 96px;
+}
+@media (max-width: 1440px) {
+  .about-awkward__right img.awkward-big {
+    margin-top: 0;
+    width: 441px;
+    height: auto;
+    margin-left: 96px;
+  }
+}
+@media (max-width: 768px) {
+  .about-awkward__right img.awkward-big {
+    width: 337px;
+    height: 289px;
+  }
+}
+@media (max-width: 481px) {
+  .about-awkward__right img.awkward-big {
+    margin-left: auto;
+  }
+}
+.about-awkward__right img.awkward-small {
+  width: 437px;
+  height: 325px;
+  position: absolute;
+  bottom: -150px;
+}
+@media (max-width: 1440px) {
+  .about-awkward__right img.awkward-small {
+    width: 325px;
+    height: auto;
+    position: absolute;
+    bottom: -45px;
+  }
+}
+@media (max-width: 768px) {
+  .about-awkward__right img.awkward-small {
+    width: 244px;
+    height: 181px;
+  }
+}
+@media (max-width: 481px) {
+  .about-awkward__right img.awkward-small {
+    bottom: -95px;
+  }
+}
+
+.molecule-4 {
+  width: 191px;
+  position: absolute;
+  left: -78px;
+  top: -86px;
+  object-fit: cover;
+  height: auto;
+}
+@media (max-width: 576px) {
+  .molecule-4 {
+    top: 0;
+    mix-blend-mode: multiply;
+    width: 73px;
+    left: -15px;
+  }
+}
+
+/*# sourceMappingURL=about-awkward.css.map */

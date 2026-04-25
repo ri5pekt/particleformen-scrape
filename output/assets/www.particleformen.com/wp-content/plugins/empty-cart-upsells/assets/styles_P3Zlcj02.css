@@ -1,0 +1,238 @@
+/* ---------------------- Section section-container ---------------------- */
+section.section-container {
+  position: relative;
+  padding: 50px 0;
+}
+section.section-container .section-inner {
+  position: relative;
+  margin: auto;
+  max-width: 1640px;
+  padding: 0 20px;
+}
+section.section-container .section-title {
+  color: #050446;
+  font-family: "montserrat";
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1;
+  text-transform: uppercase;
+  text-align: center;
+}
+@media only screen and (max-width: 1370px) {
+  section.section-container {
+    padding: 45px 0;
+  }
+  section.section-container .section-title {
+    font-size: 35px;
+  }
+}
+@media only screen and (max-width: 950px) {
+  section.section-container {
+    padding: 35px 0;
+  }
+  section.section-container .section-title {
+    font-size: 30px;
+  }
+}
+
+/* --------------------- /Section section-container ---------------------- */
+/* ---------------------- Section empty-cart-upsell-products---------------------- */
+section.empty-cart-upsell-products {
+  position: relative;
+  z-index: 3;
+}
+section.empty-cart-upsell-products .boxes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: -55px -16px;
+  margin-top: 0;
+}
+section.empty-cart-upsell-products .boxes .box {
+  width: 33.33%;
+  padding: 55px 16px;
+}
+@media only screen and (max-width: 1370px) {
+  section.empty-cart-upsell-products .boxes {
+    margin: -45px -16px;
+    margin-top: 0;
+  }
+  section.empty-cart-upsell-products .boxes .box {
+    padding: 45px 16px;
+  }
+}
+@media only screen and (max-width: 950px) {
+  section.empty-cart-upsell-products .boxes {
+    margin: -25px -14px;
+    margin-top: 0px;
+  }
+  section.empty-cart-upsell-products .boxes .box {
+    padding: 25px 14px;
+    width: 50%;
+  }
+}
+
+/* --------------------- /Section empty-cart-upsell-products ---------------------- */
+.box-product-ec-upsell .inner {
+  position: relative;
+  text-align: center;
+  max-width: 350px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+.box-product-ec-upsell .image {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  font-size: 0;
+  height: 330px;
+  width: 100%;
+  position: relative;
+}
+.box-product-ec-upsell .image img {
+  max-height: 100%;
+  width: auto;
+  transition: transform 0.5s;
+  pointer-events: none;
+}
+.box-product-ec-upsell .text {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+.box-product-ec-upsell .text .title {
+  color: #050446;
+  font-family: "montserrat", "open sans";
+  font-size: 25px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.2;
+  text-transform: capitalize;
+}
+.box-product-ec-upsell .text .description {
+  color: #222A58;
+  text-align: center;
+  font-family: "montserrat", "open sans";
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.5;
+  flex-grow: 1;
+}
+.box-product-ec-upsell .text .description p {
+  font-size: 17px;
+  margin-top: 15px;
+}
+.box-product-ec-upsell .text .buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+  justify-content: center;
+}
+.box-product-ec-upsell .text .button {
+  background: #fff;
+  color: #222A58;
+  font-family: "raleway-p", "open sans";
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 1.2;
+  text-transform: uppercase;
+  padding: 15px 25px;
+  border-radius: 7px;
+  border: 1px solid #222A58;
+  transition: background-color 0.25s, color 0.25s;
+  display: flex;
+  white-space: nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  position: relative;
+}
+.box-product-ec-upsell .text .button img {
+  height: 20px;
+  transition: 0.25s;
+}
+.box-product-ec-upsell .text .button:hover {
+  color: #fff;
+  background: #222A58;
+}
+.box-product-ec-upsell .text .button:hover img {
+  filter: brightness(0) invert(1);
+}
+.box-product-ec-upsell .text .button.loading {
+  opacity: 0.6;
+  pointer-events: none;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+}
+.box-product-ec-upsell .text .button.loading:after {
+  content: "";
+  width: 30px;
+  height: 30px;
+  border: 3px solid #222A58;
+  border-bottom-color: transparent;
+  border-radius: 50%;
+  display: inline-block;
+  box-sizing: border-box;
+  animation: rotation-loading 1s linear infinite;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) rotate(0deg);
+}
+.box-product-ec-upsell .inner {
+  cursor: pointer;
+}
+@media only screen and (max-width: 1370px) {
+  .box-product-ec-upsell .image {
+    height: 270px;
+  }
+}
+@media only screen and (max-width: 950px) {
+  .box-product-ec-upsell .image {
+    height: 150px;
+  }
+  .box-product-ec-upsell .text .title {
+    font-size: 15px;
+  }
+  .box-product-ec-upsell .text .description p {
+    font-size: 13px;
+    margin-top: 10px;
+  }
+  .box-product-ec-upsell .text .button {
+    padding: 10px 20px;
+    font-size: 13px;
+  }
+  .box-product-ec-upsell .text .button.ec-discover {
+    display: none;
+  }
+  .box-product-ec-upsell .text .button.loading:after {
+    border: 3px solid #fff;
+  }
+}
+
+@keyframes rotation-loading {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+.before-ec-upsells {
+  color: #050446;
+  font-weight: 600;
+}
+.before-ec-upsells a {
+  color: #0038B1;
+  text-decoration: underline;
+}
+.before-ec-upsells a:hover {
+  text-decoration: none;
+}/*# sourceMappingURL=styles.css.map */

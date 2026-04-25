@@ -1,0 +1,56 @@
+.section {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+@media (max-width: 1310px) {
+  .section {
+    padding: 0 20px;
+  }
+}
+
+.carousel-section {
+  background: #14161f;
+  color: #ffffff;
+  padding: 100px 0;
+}
+.carousel-section h2 {
+  font-family: "Libre Bodoni", cursive;
+  text-transform: uppercase;
+  font-weight: 400;
+}
+.carousel-section h2 {
+  font-size: 40px;
+  line-height: 48px;
+}
+@media (max-width: 576px) {
+  .carousel-section h2 {
+    font-size: 24px;
+    line-height: 32px;
+  }
+}
+.carousel-section .carousel-title {
+  margin-bottom: 35px;
+}
+.carousel-section .swiper .swiper-slide {
+  height: 465px;
+}
+.carousel-section .swiper .swiper-slide img {
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  width: 100%;
+}
+@media (max-width: 481px) {
+  .carousel-section .swiper .swiper-slide {
+    height: 280px;
+  }
+}
+.carousel-section.varros-style {
+  background: #f1eee9;
+}
+.carousel-section.varros-style h2 {
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 700;
+  color: #100f0d;
+}/*# sourceMappingURL=gravite-carousel-block.css.map */

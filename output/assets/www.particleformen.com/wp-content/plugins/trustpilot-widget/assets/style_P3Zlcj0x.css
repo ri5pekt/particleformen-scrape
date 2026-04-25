@@ -1,0 +1,13 @@
+.trustpilot-wrapper {
+  display: flex;
+}
+.trustpilot-wrapper .trustpilot-widget {
+  transform: translate(-17px, 34px);
+}
+@media (max-width: 625px) {
+  .trustpilot-wrapper .trustpilot-widget {
+    transform: scale(0.8) translate(-13vw, 0);
+  }
+}
+
+/*# sourceMappingURL=style.css.map */

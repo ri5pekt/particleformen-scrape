@@ -1,0 +1,113 @@
+section.commercials {
+  margin: 90px 0;
+}
+section.commercials .section-inner {
+  padding: 0 20px;
+  margin: auto;
+  max-width: 1400px;
+}
+section.commercials .part-top {
+  display: flex;
+  gap: 44px;
+}
+section.commercials .part-top .title {
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 800;
+  font-size: 56px;
+  line-height: 1.25;
+  color: #050446;
+  width: calc(33.33% - 30px);
+  flex-shrink: 0;
+}
+section.commercials .part-top .title span {
+  color: #0038b1;
+}
+section.commercials .part-top .description {
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 1.5;
+  color: #050446;
+  flex-grow: 1;
+}
+section.commercials .boxes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 44px;
+  margin-top: 95px;
+}
+section.commercials .boxes .box {
+  width: calc(33.33% - 30px);
+}
+section.commercials .box-video {
+  cursor: pointer;
+}
+section.commercials .box-video:hover .image .play {
+  transform: translateX(-50%) translateY(-50%) scale(1.2);
+}
+section.commercials .box-video .image {
+  height: 240px;
+  border-radius: 32px;
+  overflow: hidden;
+  position: relative;
+}
+section.commercials .box-video .image > img {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+section.commercials .box-video .image .play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-50%);
+  width: 70px;
+  opacity: 0.8;
+  transition: 0.5s;
+}
+section.commercials .box-video .image .play img {
+  max-width: 100%;
+}
+section.commercials .box-video .title {
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.5;
+  color: #050446;
+  margin-top: 10px;
+  text-align: center;
+}
+@media only screen and (max-width: 950px) {
+  section.commercials {
+    margin: 50px 0;
+  }
+  section.commercials .part-top {
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+  section.commercials .part-top .title {
+    font-size: 50px;
+    width: 100%;
+  }
+  section.commercials .part-top .description {
+    font-size: 19px;
+  }
+  section.commercials .boxes {
+    gap: 36px;
+    margin-top: 70px;
+  }
+  section.commercials .boxes .box {
+    width: 100%;
+    max-width: 400px;
+  }
+}
+
+@media only screen and (max-width: 950px) {
+  .fancybox-slide {
+    padding: 40px 10px !important;
+  }
+}/*# sourceMappingURL=commercials.css.map */

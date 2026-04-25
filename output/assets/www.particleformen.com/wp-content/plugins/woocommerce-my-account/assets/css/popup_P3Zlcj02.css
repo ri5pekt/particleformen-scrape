@@ -1,0 +1,252 @@
+.woocommerce-account:not(.pfm-rewards-view):not(.woocommerce-view-subscription) .woocommerce button:not(.btn-reset, .yotpo-button-style, .yotpo-action-button),
+.button-my-account,
+#button-my-account-shipping,
+#button-my-account-billing {
+  background: #0038b1;
+  border-radius: 8px;
+  padding: 15px 20px;
+  color: #fff;
+  font-weight: 700;
+  font-size: 20px;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s;
+  height: auto;
+  width: -moz-max-content;
+  width: max-content;
+}
+@media (max-width: 768px) {
+  .woocommerce-account:not(.pfm-rewards-view):not(.woocommerce-view-subscription) .woocommerce button:not(.btn-reset, .yotpo-button-style, .yotpo-action-button),
+  .button-my-account,
+  #button-my-account-shipping,
+  #button-my-account-billing {
+    font-size: 15px;
+    padding: 15px;
+  }
+}
+.woocommerce-account:not(.pfm-rewards-view):not(.woocommerce-view-subscription) .woocommerce button:not(.btn-reset, .yotpo-button-style, .yotpo-action-button).fullwidth,
+.button-my-account.fullwidth,
+#button-my-account-shipping.fullwidth,
+#button-my-account-billing.fullwidth {
+  width: 100%;
+}
+.woocommerce-account:not(.pfm-rewards-view):not(.woocommerce-view-subscription) .woocommerce button:not(.btn-reset, .yotpo-button-style, .yotpo-action-button):hover,
+.button-my-account:hover,
+#button-my-account-shipping:hover,
+#button-my-account-billing:hover {
+  background: rgba(0, 56, 177, 0.9);
+}
+
+.my-account-popup {
+  opacity: 0;
+  z-index: -1;
+  transition: visibility 0s 0.2s, z-index 0.2s, opacity 0.2s linear;
+  display: flex;
+  position: fixed;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  background: rgba(41, 56, 80, 0.5);
+  top: 0;
+  left: 0;
+}
+.my-account-popup .wrapper-save-for-all {
+  display: flex !important;
+  font-size: 15px !important;
+}
+@media only screen and (max-width: 950px) {
+  .my-account-popup .wrapper-save-for-all {
+    font-size: 13px !important;
+    gap: 8px;
+  }
+}
+.my-account-popup .wrapper-save-for-all input {
+  width: auto !important;
+  height: auto !important;
+}
+@media (max-width: 768px) {
+  .my-account-popup .wrapper-save-for-all {
+    width: 100%;
+  }
+}
+@media (max-width: 768px) {
+  .my-account-popup {
+    align-items: flex-end;
+  }
+}
+.my-account-popup.show {
+  z-index: 1000;
+  visibility: visible;
+  opacity: 1;
+}
+.my-account-popup.show .my-account-popup__inner {
+  animation: zoom-in 0.2s ease;
+}
+.my-account-popup:not(.show) .my-account-popup__inner {
+  animation: zoom-out 0.2s ease;
+}
+.my-account-popup .close-popup {
+  font-weight: 500;
+  font-size: 20px;
+  color: #222a58;
+  cursor: pointer;
+}
+.my-account-popup .close-popup.close-x {
+  position: absolute;
+  right: 25px;
+  top: 15px;
+}
+@media (max-width: 768px) {
+  .my-account-popup .close-popup.close-x {
+    top: 8px;
+  }
+}
+.my-account-popup__inner {
+  max-width: 800px;
+  max-height: 850px;
+  background: #fff;
+  border-radius: 25px;
+  padding: 50px 50px 25px;
+  position: relative;
+}
+@media (max-width: 768px) {
+  .my-account-popup__inner {
+    padding: 40px 10px 10px;
+    max-width: 100%;
+    width: 100%;
+    border-radius: 25px 25px 0 0;
+  }
+}
+.my-account-popup__inner ::-webkit-scrollbar {
+  width: 7px;
+  height: 5px;
+  background-color: #eee;
+  border-radius: 10px;
+}
+.my-account-popup__inner ::-webkit-scrollbar-thumb {
+  background-color: #69c3eb;
+  border-radius: 10px;
+}
+.my-account-popup__inner ::-webkit-scrollbar-thumb:hover {
+  background-color: #61b4d8;
+}
+.my-account-popup__inner h2 {
+  margin-bottom: 30px;
+}
+.my-account-popup__inner .form-fields {
+  display: grid;
+  grid-template-columns: 48% 48%;
+  -moz-column-gap: 4%;
+       column-gap: 4%;
+}
+@media (max-width: 576px) {
+  .my-account-popup__inner .form-fields {
+    grid-template-columns: 100%;
+  }
+}
+.my-account-popup__inner .form-fields p {
+  font-size: 13px;
+  line-height: 17px;
+}
+.my-account-popup__inner .form-fields .form-row {
+  position: relative;
+}
+.my-account-popup__inner .form-fields .form-row.address-field.validate-state:not(.validate-required) {
+  display: none;
+}
+.my-account-popup__inner .form-fields .form-row label {
+  position: absolute;
+  top: -13px;
+  left: 10px;
+  opacity: 0.6;
+}
+.my-account-popup__inner .form-fields .form-row input,
+.my-account-popup__inner .form-fields .form-row select {
+  margin-bottom: 10px;
+}
+.my-account-popup__inner .form-fields .form-row .select2-selection__rendered {
+  display: none;
+}
+.my-account-popup__inner .woocommerce-Button,
+.my-account-popup__inner #button-my-account-shipping,
+.my-account-popup__inner #button-my-account-billing {
+  float: right;
+  min-width: 240px;
+}
+@media (max-width: 768px) {
+  .my-account-popup__inner .woocommerce-Button,
+  .my-account-popup__inner #button-my-account-shipping,
+  .my-account-popup__inner #button-my-account-billing {
+    min-width: 140px;
+  }
+}
+.my-account-popup__inner .edit-account {
+  overflow-y: scroll;
+  max-height: 560px;
+  min-width: 700px;
+  padding-right: 20px;
+  padding-top: 10px;
+}
+@media only screen and (max-width: 950px) {
+  .my-account-popup__inner .edit-account {
+    padding-right: 10px;
+  }
+}
+@media (max-width: 768px) {
+  .my-account-popup__inner .edit-account {
+    min-width: auto;
+  }
+}
+.my-account-popup__inner .edit-account h2 {
+  text-align: center;
+  color: #0038b1;
+  font-size: 30px;
+  font-weight: 800;
+  margin-bottom: 40px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+@media (max-width: 768px) {
+  .my-account-popup__inner .edit-account h2 {
+    font-size: 25px;
+  }
+}
+.my-account-popup__inner .edit-account h2::first-letter {
+  font-size: 115%;
+}
+.my-account-popup__inner p:not(.form-row, .text) {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 40px;
+}
+@media only screen and (max-width: 950px) {
+  .my-account-popup__inner p:not(.form-row, .text) {
+    gap: 20px;
+  }
+}
+.my-account-popup__inner p:not(.form-row, .text) button,
+.my-account-popup__inner p:not(.form-row, .text) .button-my-account,
+.my-account-popup__inner p:not(.form-row, .text) #button-my-account-shipping,
+.my-account-popup__inner p:not(.form-row, .text) #button-my-account-billing {
+  padding: 7px 20px;
+}
+
+@keyframes zoom-in {
+  0% {
+    transform: scale(0, 0);
+  }
+  100% {
+    transform: scale(1, 1);
+  }
+}
+@keyframes zoom-out {
+  0% {
+    transform: scale(1, 1);
+  }
+  100% {
+    transform: scale(0.5, 0.5);
+  }
+}/*# sourceMappingURL=popup.css.map */

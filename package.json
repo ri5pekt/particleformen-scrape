@@ -1,0 +1,12 @@
+{
+  "name": "particleformen-scrape",
+  "version": "1.0.0",
+  "description": "Scraper for particleformen.com — captures screenshots, HTML, and CSS for reference",
+  "main": "scraper.js",
+  "scripts": {
+    "scrape": "node scraper.js"
+  },
+  "dependencies": {
+    "playwright": "^1.44.0"
+  }
+}
